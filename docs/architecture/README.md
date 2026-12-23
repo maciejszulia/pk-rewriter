@@ -28,18 +28,9 @@ Quality goals:
 
 ## 3 Context and scope
 
-```mermaid
-%%{init: {"flowchart": {"curve": "stepAfter"}, "themeVariables": {"fontFamily": "Helvetica, Arial, sans-serif"}}}%%
-flowchart LR
-    User["User (terminal or browser)"] -->|"text"| PK["pk-rewriter"]
-    MCPClient["MCP client"] -->|"stdio: pk_lint, pk_rewrite, pk_rule"| PK
-    PK -->|"POST /api/chat"| Ollama["Ollama server (qwen3.5, pk-qwen)"]
-    Ollama -->|"answer, token counts"| PK
-    PK -->|"PK text, violations"| User
-    PKRepo["PK repository (commit e5c9248)"] -->|"pklint.py, data/items.csv"| PK
-    PK -->|"image on tag v*"| GHCR["GitHub Container Registry"]
-    HF["Hugging Face Hub (Qwen3.5-0.8B)"] -->|"base weights for pk-lora"| PK
-```
+<img src="../diagrams/context.svg" width="900" alt="System context. User (terminal or browser) to pk-rewriter: text; MCP client to pk-rewriter: stdio: pk_lint, pk_rewrite, pk_rule; pk-rewriter to Ollama server (qwen3.5, pk-qwen): POST /api/chat; Ollama server (qwen3.5, pk-qwen) to pk-rewriter: answer, token counts; pk-rewriter to User (terminal or browser): PK text, violations; PK repository (commit e5c9248) to pk-rewriter: pklint.py, data/items.csv; pk-rewriter to GitHub Container Registry: image on tag v*; Hugging Face Hub (Qwen3.5-0.8B) to pk-rewriter: base weights for pk-lora.">
+
+Diagram source: [context.d2](../diagrams/context.d2).
 
 | Partner | Interface |
 |---|---|
@@ -58,24 +49,9 @@ flowchart LR
 
 ## 5 Building block view
 
-```mermaid
-%%{init: {"flowchart": {"curve": "stepAfter"}, "themeVariables": {"fontFamily": "Helvetica, Arial, sans-serif"}}}%%
-flowchart TB
-    CLI["cli.py / __main__.py"] --> Core["rewrite.py: prompt, loop, checks"]
-    API["api.py (FastAPI)"] --> Core
-    API --> Web["web/index.html"]
-    MCP["mcp_server.py (MCPServer)"] --> Core
-    API --> Lint["pklint.py (21 checks)"]
-    Core --> Lint
-    Core -->|"urllib"| OllamaAPI["Ollama /api/chat"]
-    Eval["eval/run_eval.py"] --> Core
-    Eval --> Items["data/items.csv (44 texts)"]
-    Eval --> Results["eval/results/*.jsonl, summary.*"]
-    MakeData["models/pk-lora/make_data.py"] --> Core
-    MakeData --> Corpus["data/corpus.csv"]
-    Train["models/pk-lora/train.py"] --> MakeData
-    EvalHF["models/pk-lora/eval_hf.py"] --> Results
-```
+<img src="../diagrams/building-blocks.svg" width="900" alt="Building blocks. cli.py / __main__.py to rewrite.py: prompt, loop, checks; api.py (FastAPI) to rewrite.py: prompt, loop, checks; api.py (FastAPI) to web/index.html; mcp_server.py (MCPServer) to rewrite.py: prompt, loop, checks; api.py (FastAPI) to pklint.py (21 checks); rewrite.py: prompt, loop, checks to pklint.py (21 checks); rewrite.py: prompt, loop, checks to Ollama /api/chat: urllib; eval/run_eval.py to rewrite.py: prompt, loop, checks; eval/run_eval.py to data/items.csv (44 texts); eval/run_eval.py to eval/results/*.jsonl, summary.*; models/pk-lora/make_data.py to rewrite.py: prompt, loop, checks; models/pk-lora/make_data.py to data/corpus.csv; models/pk-lora/train.py to models/pk-lora/make_data.py; models/pk-lora/eval_hf.py to eval/results/*.jsonl, summary.*.">
+
+Diagram source: [building-blocks.d2](../diagrams/building-blocks.d2).
 
 | Building block | Path | Responsibility |
 |---|---|---|
@@ -95,27 +71,9 @@ flowchart TB
 
 ### Rewrite through the HTTP API
 
-```mermaid
-%%{init: {"sequence": {"rightAngles": true}, "themeVariables": {"fontFamily": "Helvetica, Arial, sans-serif"}}}%%
-sequenceDiagram
-    participant Client as Browser or curl
-    participant API as api.py
-    participant Core as rewrite.py
-    participant Ollama as Ollama /api/chat
-    participant Lint as pklint.py
-    Client->>API: POST /rewrite with text, model, rounds
-    API->>API: Validate text length, model in PK_MODELS, rounds 1 to 3
-    API->>Core: rewrite(text, model, rounds)
-    loop At most 3 calls, stop at 0 problems
-        Core->>Ollama: System prompt, text, earlier answer and repair prompt
-        Ollama-->>Core: Answer
-        Core->>Lint: lint(answer)
-        Lint-->>Core: Violations per code and sentence
-        Core->>Core: Number check and empty-answer check
-    end
-    Core-->>API: Round with the fewest problems, ok, rounds, history
-    API-->>Client: JSON result, or 502 when Ollama fails
-```
+<img src="../diagrams/rewrite-through-the-http-api.svg" width="900" alt="Rewrite through the HTTP API. Browser or curl to api.py: POST /rewrite with text, model, rounds; api.py: Validate text length, model in PK_MODELS, rounds 1 to 3; api.py to rewrite.py: rewrite(text, model, rounds); start of the loop, At most 3 calls, stop at 0 problems; rewrite.py to Ollama /api/chat: System prompt, text, earlier answer and repair prompt; Ollama /api/chat to rewrite.py: Answer; rewrite.py to pklint.py: lint(answer); pklint.py to rewrite.py: Violations per code and sentence; rewrite.py: Number check and empty-answer check; end of the loop; rewrite.py to api.py: Round with the fewest problems, ok, rounds, history; api.py to Browser or curl: JSON result, or 502 when Ollama fails.">
+
+Diagram source: [rewrite-through-the-http-api.d2](../diagrams/rewrite-through-the-http-api.d2).
 
 1. `api.py` rejects an unknown model, an empty text or a text above 2000 characters before any model call.
 2. `rewrite.rewrite` sends the system prompt and the text to Ollama with `stream: false`, `think: false` and the fixed options `temperature` 0.7, `top_p` 0.8, `top_k` 20, `seed` 42, `num_ctx` 4096, `num_predict` 1024.

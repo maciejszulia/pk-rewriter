@@ -1,0 +1,28 @@
+# System context
+# Render: d2 --layout elk --pad 20 context.d2 context.svg
+direction: right
+vars: { d2-config: { layout-engine: elk } }
+classes: {
+  box: { style: { fill: "#ffffff"; stroke: "#14284b"; stroke-width: 2; font-color: "#14284b"; border-radius: 0; font-size: 26 } }
+  person: { style: { fill: "#dcebff"; stroke: "#14284b"; stroke-width: 2; font-color: "#14284b"; border-radius: 0; font-size: 26 } }
+  db: { shape: cylinder; style: { fill: "#e3e9f4"; stroke: "#14284b"; stroke-width: 2; font-color: "#14284b"; font-size: 26 } }
+  group: { style: { fill: "#f4f6fa"; stroke: "#14284b"; border-radius: 0; font-size: 28; bold: true; font-color: "#14284b" } }
+  line: { style: { stroke: "#14284b"; border-radius: 0; font-size: 26; font-color: "#14284b" } }
+  dashed: { style: { stroke: "#14284b"; border-radius: 0; stroke-dash: 5; font-size: 26; font-color: "#14284b" } }
+}
+
+user: "User (terminal\nor browser)" { class: person }
+pk: "pk-rewriter" { class: box }
+mcpclient: "MCP client" { class: box }
+ollama: "Ollama server\n(qwen3.5,\npk-qwen)" { class: box }
+pkrepo: "PK repository\n(commit e5c9248)" { class: box }
+ghcr: "GitHub Container\nRegistry" { class: box }
+hf: "Hugging Face Hub\n(Qwen3.5-0.8B)" { class: box }
+user -> pk: "text" { class: line }
+mcpclient -> pk: "stdio: pk_lint,\npk_rewrite,\npk_rule" { class: line }
+pk -> ollama: "POST /api/chat" { class: line }
+ollama -> pk: "answer, token\ncounts" { class: line }
+pk -> user: "PK text,\nviolations" { class: line }
+pkrepo -> pk: "pklint.py,\ndata/items.csv" { class: line }
+pk -> ghcr: "image on tag v*" { class: line }
+hf -> pk: "base weights for\npk-lora" { class: line }

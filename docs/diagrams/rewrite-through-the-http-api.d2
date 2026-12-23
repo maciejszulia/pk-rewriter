@@ -1,0 +1,28 @@
+# Rewrite through the HTTP API
+# Render: d2 --layout elk --pad 20 rewrite-through-the-http-api.d2 rewrite-through-the-http-api.svg
+shape: sequence_diagram
+classes: {
+  actor: { style: { fill: "#ffffff"; stroke: "#14284b"; stroke-width: 2; font-color: "#14284b"; border-radius: 0; font-size: 30; bold: true } }
+  msg: { style: { stroke: "#14284b"; font-color: "#14284b"; font-size: 28 } }
+  reply: { style: { stroke: "#14284b"; stroke-dash: 5; font-color: "#14284b"; font-size: 28 } }
+  frame: { style: { fill: "#f4f6fa"; stroke: "#14284b"; font-color: "#14284b"; font-size: 28; border-radius: 0; bold: true; stroke-width: 1 } }
+}
+
+client: "Browser or curl" { class: actor }
+api: "api.py" { class: actor }
+core: "rewrite.py" { class: actor }
+ollama: "Ollama /api/chat" { class: actor }
+lint: "pklint.py" { class: actor }
+client -> api: "POST /rewrite with text,\nmodel, rounds" { class: msg }
+api -> api: "Validate text length,\nmodel in PK_MODELS, rounds\n1 to 3" { class: msg }
+api -> core: "rewrite(text, model,\nrounds)" { class: msg }
+frame_1: "At most 3 calls, stop at 0 problems" {
+  class: frame
+  core -> ollama: "System prompt, text,\nearlier answer and repair\nprompt" { class: msg }
+  ollama -> core: "Answer" { class: reply }
+  core -> lint: "lint(answer)" { class: msg }
+  lint -> core: "Violations per code and\nsentence" { class: reply }
+  core -> core: "Number check and\nempty-answer check" { class: msg }
+}
+core -> api: "Round with the fewest\nproblems, ok, rounds,\nhistory" { class: reply }
+api -> client: "JSON result, or 502 when\nOllama fails" { class: reply }
