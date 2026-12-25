@@ -10,6 +10,8 @@ Lokalny model Qwen3.5 przepisuje polski tekst na Polszczyznę Kontrolowaną (PK)
 | runda | 1 wywołanie modelu i 1 sprawdzenie wyniku. | próba, iteracja |
 | pętla | Ciąg rund dla 1 tekstu. Pętla kończy się po rundzie z 0 naruszeń albo po rundzie nr 3. | proces |
 | miara M | Odsetek tekstów, które mają 0 naruszeń po pętli. | skuteczność |
+| pytanie kontrolne | Pytanie o tekst ze znaną odpowiedzią „Tak” albo „Nie”. Każdy tekst ma 2 pytania kontrolne. | test |
+| miara Q | Odsetek tekstów, które mają 0 naruszeń po pętli i 2 zaliczone pytania kontrolne. | jakość |
 | wzorzec | Tekst w PK, który autor zbioru testowego napisał dla tekstu źródłowego. | referencja, odpowiedź |
 | chrF | Miara zgodności znaków między wynikiem a wzorcem w skali od 0 do 100 włącznie. | podobieństwo |
 | znacznik | Napis `[DO USTALENIA: czego brakuje]`, który model wstawia w miejsce brakującego faktu. | luka |
@@ -26,15 +28,15 @@ Projekt mierzy, jak model językowy na laptopie Lenovo ThinkPad T470p przepisuje
 
 ## Wyniki
 
-| Model | Teksty | 0 naruszeń po pierwszym wywołaniu (%) | 0 naruszeń po pętli, M (%) | Średnia liczba rund | chrF po pierwszym wywołaniu | chrF po pętli | Sekundy na tekst | Tokeny na sekundę |
-|---|---|---|---|---|---|---|---|---|
-| tekst źródłowy bez modelu | 44 | 40,9 | – | – | 58,51 | – | – | – |
-| qwen3.5:0.8b | 44 | 36,4 | 50,0 | 2,16 | 29,86 | 30,64 | 27,66 | 7,3 |
-| qwen3.5:2b | 44 | 22,7 | 43,2 | 2,36 | 37,60 | 38,87 | 46,16 | 7,6 |
-| qwen3.5:4b | 44 | 77,3 | 93,2 | 1,34 | 41,55 | 42,24 | 44,40 | 5,1 |
-| pk-qwen | 44 | 81,8 | 93,2 | 1,27 | 39,39 | 39,58 | 45,01 | 5,0 |
-| qwen3.5-0.8b-hf-short | 44 | 40,9 | 52,3 | 2,09 | 51,13 | 50,44 | 14,73 | 3,5 |
-| pk-lora-0.8b | 44 | 77,3 | 84,1 | 1,39 | 42,27 | 41,96 | 9,90 | 3,4 |
+| Model | Teksty | 0 naruszeń po pierwszym wywołaniu (%) | 0 naruszeń po pętli, M (%) | 0 naruszeń i zaliczone pytania kontrolne, Q (%) | Średnia liczba rund | chrF po pierwszym wywołaniu | chrF po pętli | Sekundy na tekst | Tokeny na sekundę |
+|---|---|---|---|---|---|---|---|---|---|
+| tekst źródłowy bez modelu | 44 | 40,9 | – | 38,6 | – | 58,51 | – | – | – |
+| qwen3.5:0.8b | 44 | 36,4 | 50,0 | 25,0 | 2,16 | 29,86 | 30,64 | 27,66 | 7,3 |
+| qwen3.5:2b | 44 | 22,7 | 43,2 | 27,3 | 2,36 | 37,60 | 38,87 | 46,16 | 7,6 |
+| qwen3.5:4b | 44 | 77,3 | 93,2 | 61,4 | 1,34 | 41,55 | 42,24 | 44,40 | 5,1 |
+| pk-qwen | 44 | 81,8 | 93,2 | 63,6 | 1,27 | 39,39 | 39,58 | 45,01 | 5,0 |
+| qwen3.5-0.8b-hf-short | 44 | 40,9 | 52,3 | 43,2 | 2,09 | 51,13 | 50,44 | 14,73 | 3,5 |
+| pk-lora-0.8b | 44 | 77,3 | 84,1 | 59,1 | 1,39 | 42,27 | 41,96 | 9,90 | 3,4 |
 
 ![Wykres: odsetek tekstów z 0 naruszeń dla każdego modelu](eval/results/summary.png)
 
@@ -47,6 +49,9 @@ Wnioski z pomiaru:
 - Model qwen3.5:4b ma 0 naruszeń w 77,3 % tekstów po pierwszym wywołaniu. Po pętli model qwen3.5:4b ma 0 naruszeń w 93,2 % tekstów. Model qwen3.5:4b potrzebuje średnio 1,34 wywołania na tekst.
 - Po pierwszym wywołaniu model qwen3.5:2b ma 0 naruszeń w 22,7 % tekstów. Model qwen3.5:0.8b ma 0 naruszeń w 36,4 % tekstów. Tekst źródłowy bez modelu ma 0 naruszeń w 40,9 % tekstów.
 - Każdy model ma niższą wartość chrF niż tekst źródłowy bez zmian. Wzorce zachowują słowa tekstu źródłowego. Modele zmieniają nazwy obiektów, dodają zdania oraz pomijają treść.
+- Miara M opisuje linter, a nie znaczenie. Miara Q modelu qwen3.5:4b wynosi 61,4 %. Miara Q modelu `pk-lora` wynosi 59,1 %. Na pytania kontrolne odpowiada model `claude-haiku-5-5`, który widzi tylko wynik.
+- Miara Q jest górną granicą. Model `pk-lora` wstawił słowo „Przedłużacz” w 6 wynikach. 5 z tych 6 wyników zalicza pytania kontrolne.
+- Pełny odczyt 37 wyników modelu `pk-lora` z 0 naruszeń zostawia 10 wyników, które zachowują znaczenie. Wynik 10 z 44 tekstów to 22,7 %. Tekst źródłowy bez zmian ma 0 naruszeń w 40,9 % tekstów. Plik [eval/judge/reading-pk-lora-0.8b.csv](eval/judge/reading-pk-lora-0.8b.csv) podaje powód każdej oceny. Pełny odczyt wykonał 1 raz model `claude-opus-5-6`. Drugiej oceny brakuje.
 - Linter `pklint` nie sprawdza znaczenia. Model qwen3.5:4b zmienił znaczenie w co najmniej 3 wynikach z 0 naruszeń:
   - Tekst „Jan powiedział Piotrowi, że jego pompa przecieka.” zmienił się w tekst „Pompa P1 nie przecieka. Jan powiadomił Piotra, aby sprawdził stan pompy P1.”. Wynik odwraca fakt.
   - Tekst „Regularnie sprawdzaj ciśnienie.” zmienił się w tekst „Sprawdzaj ciśnienie co najmniej raz dziennie.”. Wynik zgaduje częstość zamiast znacznika.
@@ -60,6 +65,7 @@ Wyszukiwanie w serwisie Hugging Face nie znalazło polskiego modelu dla języka 
 
 - Model `pk-qwen` to model qwen3.5:4b z promptem PK oraz parametrami w pliku `models/pk-qwen/Modelfile`. Klient wysyła do modelu `pk-qwen` tylko tekst. Model `pk-qwen` ma 0 naruszeń w 93,2 % tekstów po pętli.
 - Model `pk-lora` to adapter LoRA dla modelu Qwen3.5-0.8B. Model qwen3.5:4b przepisał 96 zdań z 5 aktów prawnych. Linter `pklint` przyjął 74 wyniki. Filtry zostawiły 47 par. Trening na procesorze laptopa trwał 13,2 min.
+- Adapter `pk-lora` nauczył model przechodzić kontrolę lintera. Znaczenie zachowuje 10 z 37 wyników z 0 naruszeń.
 - Z adapterem `pk-lora` model Qwen3.5-0.8B ma 0 naruszeń w 84,1 % tekstów po pętli. Bez adaptera model Qwen3.5-0.8B ma 0 naruszeń w 52,3 % tekstów po pętli. Model bez adaptera kopiuje tekst źródłowy w 24 odpowiedziach z 44.
 - Program Ollama w wersji 0.34.1 odrzuca adapter LoRA. Biblioteka `transformers` uruchamia model `pk-lora`.
 
@@ -110,6 +116,7 @@ Workflow `image.yml` publikuje obraz `ghcr.io/maciejszulia/pk-rewriter` dla każ
 - Linter `pklint` sprawdza tylko reguły, które wyrażenie regularne rozstrzyga. Reguły A1, B2, B4 oraz B6 wymagają oceny człowieka. Test 2 znaczeń także wymaga oceny człowieka.
 - Wynik z 0 naruszeń spełnia każdą regułę, którą linter sprawdza. Taki wynik nadal wymaga oceny człowieka.
 - Linter pomija cytaty w cudzysłowie oraz kod. Tekst w cudzysłowie zostaje bez kontroli.
+- Pytania kontrolne sprawdzają 2 fakty na tekst. Tekst o innej rzeczy zalicza część pytań kontrolnych.
 - Miara chrF porównuje znaki, a nie znaczenie. Odpowiedź ze znacznikiem spełnia zasadę 1 standardu PK, a miara chrF obniża wynik takiej odpowiedzi.
 - Ewaluacja ma 44 teksty, 1 ziarno losowania oraz 1 bieg dla każdego modelu. Zmiana wyniku o 1 tekst zmienia odsetek o 2,3 punktu procentowego.
 - Laptop uruchamiał inne programy w czasie ewaluacji. Plik [docs/hardware.md](docs/hardware.md) podaje obciążenie procesora.

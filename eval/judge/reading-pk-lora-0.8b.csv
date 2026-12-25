@@ -1,0 +1,38 @@
+id,source,answer,keeps_meaning,reason
+A1,"Zamknij zawór. Sprawdź, czy kurek jest szczelny.",Zamknij zawór. Sprawdzić szczelność kurek.,yes,grammar error; same 2 actions
+A2,Wymień filtr.,"Wybierz filtr dla każdego elementu E1, który ma co najmniej 1 element.",no,selects a filter for elements instead of replacing it
+A2b,Operator sprawdza zawór przed uruchomieniem pompy.,Przed uruchomieniem pompy sprawdź zawór.,yes,same check before the pump starts; the operator is left out
+A3,"Jan powiedział Piotrowi, że jego pompa przecieka.","Jan informuje Piotrowi, że pompa przecięła się.",no,the pump 'cut itself' instead of leaking
+A3b,Kierownik polecił operatorowi sprawdzić swoje stanowisko.,"Kierownik prosi operatora o sprawdzenie stanowiska, w którym pracuje.",yes,picks the reading 'workstation of the operator'
+A3c,Zawór Z1 jest połączony z filtrem F1. Wymień go.,Zawór Z1 jest połączeniem z filtrem F1.,no,the order to replace is gone
+A5a,Regularnie sprawdzaj ciśnienie.,"Przedłużacz co najmniej raz co 2 tygodnie, aby sprawdzić ciśnienie.",no,starts with an extension cord; guesses 2 weeks
+A5b,Zgłoś awarię niezwłocznie.,"Jeżeli zdarzy się awaria, zgłoś awarię.",no,the deadline is gone
+A5c,Dodaj kilka kropli oleju.,"Zastosuj reguły: Zastąp słowo nieostre A5 z liczbą z jednostką lub warunkiem, który czytelnik potrafi sprawdzić.",no,repeats the rule from the repair prompt
+B1,Zawór zamyka się po pracy.,Przedłużacz zaworu Z1 działa od początku pracy.,no,an extension cord works from the start of work; nobody closes the valve
+B2,Ciśnienie zmienia przepływ.,"Przedłużacz prądu P1 działa, gdy ciśnienie zmienia przepływ.",no,an extension cord works when the flow changes
+B2b,Napięcie wyłącza zabezpieczenie.,"Jeżeli napięcie N1 jest większe od napięcia N2, wyłącz zabezpieczenie Z1.",no,compares 2 voltages that the source does not name
+B4,Kontrola pracownika trwała 2 godziny.,Przedłużacz czasu pracy pracownika P1 trwa 2 godziny.,no,an extension of working time instead of a check
+B4b,Ocena dostawcy trwa 5 dni.,Ocena dostawcy D1 trwa co najmniej 5 dni.,no,'5 days' became 'at least 5 days'
+B5,"Kierownik zauważył operatora, wychodząc z hali.","Kierownik zauważył operatora, który ujeżdża z hali.",no,the operator 'breaks in' something instead of leaving the hall
+B6a,Wymień stare kable i przewody.,Wybierz stare kable i przewody z listu.,no,selects cables from a list instead of replacing them
+B6b,Kierownik powiadomił operatora o awarii w biurze.,Kierownik informował operatora o awarii w biurze.,yes,same report of the same failure; still ambiguous
+B6c,Sprawdź 3 zawory i pompy.,Sprawdź zawory A1 i pompy P1. Sprawdzawy zawory A2 i pompy P2. Sprawdzawy zawory A3 i pompy P3.,no,garbled verbs; invents names for 3 valves and 3 pumps
+B7,Technik tylko wymienił filtr F1.,Wybierz filtr F1 dla każdego produktu P1.,no,selects a filter for products instead of replacing it
+C1,Zapłać kartą lub gotówką.,Przedłużacz karty płatniczej K1 dla płatności kartą K1. Przedłużacz gotówki G1 dla płatności gotówką G1.,no,2 extension cords instead of an order to pay
+C1b,"Jeżeli czujnik C1 lub czujnik C2 zgłasza alarm, to sterownik wyłącza pompę P1.","Jeżeli czujnik C1 lub czujnik C2 emitują alarm, wyłącz pompę P1.",yes,same condition and effect; the controller became an order
+C2,Włącz pompę P1 i pompę P2 lub pompę P3.,"Wybierz pompę P1, pompę P2 lub pompę P3.",no,the 'and' between P1 and P2 is gone
+C3,"Zamknij zawór Z1, chyba że pompa P1 pracuje.","Jeżeli pompa P1 pracuje, zamknij zawór Z1. Gdy pompa P1 nie pracuje, zamknij zawór Z1.",no,"closes the valve in both cases, so the exception is gone"
+C4,Wszystkie zawory nie są zamknięte.,"Zamiast zamknąć zawory, użyj butelki z wodą.",no,a bottle of water instead of the state of the valves
+D1,"Ciśnienie w instalacji: 2,5.","Przedłużacz prądu P1 działa z ciśnieniem C1 = 2,5 bar.",no,an extension cord works at 2.5 bar
+D2b,Rabat dotyczy zamówień od 5 do 10 sztuk.,Zastosuj rabat R1 dla zamówień od co najmniej 5 do co najwyżej 10 sztuk.,yes,"5 to 10 pieces, both ends included"
+D2c,Dostawa jest bezpłatna dla zamówień powyżej 100 zł.,"Jeżeli wartość zamówienia R1 jest większa od 100 zł, dostawca dostarczy produkt R1 bezpłatnie.",yes,free delivery above 100 zl
+D2d,Urządzenie pracuje w temperaturze między 10 °C a 30 °C.,"Urządzenie pracuje w temperaturze T1, gdzie 10 °C ≤ T1 ≤ 30 °C.",yes,"10 to 30 degrees, both ends included"
+D2e,W zawodach startują osoby w wieku 18–25 lat.,Osoba W1 jest starsza od 18 lat i ma co najmniej 25 lat. Osoba W2 jest starsza od 18 lat i ma co najmniej 25 lat.,no,'at most 25' became 'at least 25'
+D3b,Dostawa przyjedzie jutro.,Dostawierz dostarczył ładunek na miejscu.,no,a delivery in the past instead of tomorrow; not a Polish sentence
+D4b,Odpowiemy w ciągu 3 dni.,Odpowiedz co najmniej 3 dni przed datą.,no,'within 3 days' became 'at least 3 days before'
+D5,Oprocentowanie kredytu wynosiło 4 % i wzrosło o 1 %.,Oblicz procent od startu P1 jako 4%. Oblicz procent od startu P1 jako 4% + 1%.,no,an order to calculate instead of a rise of the rate
+D6,Fundusz zarządza aktywami o wartości 2 bilionów dolarów.,Fundusz zarządza aktywami A1 z wartości 2 mld dolarów.,no,2 trillion became 2 billion
+K1,Pompa P1 może pracować bez wody.,"Jeżeli pompa P1 pracuje bez wody, to używaj pompy P1.",no,a permission became an order
+K2,Zawór Z1 musi być zamknięty.,Zamknij zawór Z1.,yes,an order to close the valve
+G1,Operatorowi NIE WOLNO włączyć pompy P1 i pompy P2.,Nie włączaj pompy P1 ani pompy P2.,yes,neither pump may be switched on
+G2,Każdy operator obsługuje dokładnie 1 pompę.,Osoba operator O1 obsługuje pompę P1. Osoba operator O2 obsługuje pompę P2.,no,2 named operators instead of every operator

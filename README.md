@@ -16,21 +16,21 @@ PK is plain Polish plus a set of rules; each rule removes one source of sentence
 
 ## Results
 
-Measured on 2026-11-15 on the laptop described in [Machine](#machine); source: `eval/results/summary.json`, written by `python eval/run_eval.py --summary`.
+Measured on 2026-11-15 on the laptop described in [Machine](#machine); source: `eval/results/summary.json`, written by `python eval/run_eval.py --summary`. The column Q was added on 2026-12-25 for the same answers.
 
-| Model | Texts | 0 violations after call 1 (%) | 0 violations after loop, M (%) | Mean rounds | chrF after call 1 | chrF after loop | Seconds per text | Tokens per second |
-|---|---|---|---|---|---|---|---|---|
-| source text (nat), no model | 44 | 40.9 | – | – | 58.51 | – | – | – |
-| qwen3.5:0.8b | 44 | 36.4 | 50.0 | 2.16 | 29.86 | 30.64 | 27.66 | 7.3 |
-| qwen3.5:2b | 44 | 22.7 | 43.2 | 2.36 | 37.6 | 38.87 | 46.16 | 7.6 |
-| qwen3.5:4b | 44 | 77.3 | 93.2 | 1.34 | 41.55 | 42.24 | 44.4 | 5.1 |
-| pk-qwen | 44 | 81.8 | 93.2 | 1.27 | 39.39 | 39.58 | 45.01 | 5.0 |
-| qwen3.5-0.8b-hf-short | 44 | 40.9 | 52.3 | 2.09 | 51.13 | 50.44 | 14.73 | 3.5 |
-| pk-lora-0.8b | 44 | 77.3 | 84.1 | 1.39 | 42.27 | 41.96 | 9.9 | 3.4 |
+| Model | Texts | 0 violations after call 1 (%) | 0 violations after loop, M (%) | 0 violations and control questions passed, Q (%) | Mean rounds | chrF after call 1 | chrF after loop | Seconds per text | Tokens per second |
+|---|---|---|---|---|---|---|---|---|---|
+| source text (nat), no model | 44 | 40.9 | – | 38.6 | – | 58.51 | – | – | – |
+| qwen3.5:0.8b | 44 | 36.4 | 50.0 | 25.0 | 2.16 | 29.86 | 30.64 | 27.66 | 7.3 |
+| qwen3.5:2b | 44 | 22.7 | 43.2 | 27.3 | 2.36 | 37.6 | 38.87 | 46.16 | 7.6 |
+| qwen3.5:4b | 44 | 77.3 | 93.2 | 61.4 | 1.34 | 41.55 | 42.24 | 44.4 | 5.1 |
+| pk-qwen | 44 | 81.8 | 93.2 | 63.6 | 1.27 | 39.39 | 39.58 | 45.01 | 5.0 |
+| qwen3.5-0.8b-hf-short | 44 | 40.9 | 52.3 | 43.2 | 2.09 | 51.13 | 50.44 | 14.73 | 3.5 |
+| pk-lora-0.8b | 44 | 77.3 | 84.1 | 59.1 | 1.39 | 42.27 | 41.96 | 9.9 | 3.4 |
 
 ![Bar chart of texts with 0 violations per model](eval/results/summary.png)
 
-Test set: the 44 texts of `data/items.csv` from the PK repository (commit `e5c9248`); each has 2 reference rewrites in PK that pick different readings. A **violation** is a pklint hit, a number of the source that is missing in the answer, or an empty answer. **M** is the share of texts with 0 violations after the loop. chrF uses the closer of the 2 references (character n-grams of order 1 to 6, whitespace removed, $\beta = 2$):
+Test set: the 44 texts of `data/items.csv` from the PK repository (commit `e5c9248`); each has 2 reference rewrites in PK that pick different readings. A **violation** is a pklint hit, a number of the source that is missing in the answer, or an empty answer. **M** is the share of texts with 0 violations after the loop. **Q** is the share of texts that also pass 2 control questions, answered by a second model that sees only the rewrite (`eval/judge.py`, Claude Haiku 5.5). chrF uses the closer of the 2 references (character n-grams of order 1 to 6, whitespace removed, $\beta = 2$):
 
 $$\mathrm{chrF}_\beta = 100 \cdot \frac{(1+\beta^2)\,\bar P\,\bar R}{\beta^2\,\bar P + \bar R}$$
 
@@ -41,6 +41,8 @@ What the numbers say:
 - **qwen3.5:4b** writes 77.3 % of the texts with 0 violations after 1 call and 93.2 % after the repair loop, with 1.34 calls per text on average. The most frequent violation after call 1 is a lower-case keyword (KW: „musi”, „może”).
 - **qwen3.5:2b** and **qwen3.5:0.8b** do not reach the level of the source text after 1 call (22.7 % and 36.4 % against 40.9 %). The loop lifts them to 43.2 % and 50.0 %.
 - **Every model has a lower chrF than the unchanged source text** (58.5). The references keep the wording of the source; the models rename objects, add sentences and drop content. A higher M does not come with a higher chrF.
+- **M measures the linter, not the meaning.** With the control questions qwen3.5:4b drops from 93.2 % to 61.4 % and pk-lora from 84.1 % to 59.1 %. Q is still an upper bound: the questions are easy, and 5 of the 6 answers of pk-lora about an extension cord („Przedłużacz”) that the source never mentions pass them. The judge itself is rarely the problem: it accepts 126 of the 132 source texts and reference rewrites.
+- **A full reading of the 37 clean answers of pk-lora leaves 10 that keep the meaning, 22.7 % of the 44 texts.** The reader was a language model (`claude-opus-5-6`), 1 pass, no second rater; every verdict has a reason you can check: [eval/judge/reading-pk-lora-0.8b.csv](eval/judge/reading-pk-lora-0.8b.csv). The unchanged source text has 0 violations in 40.9 % of the texts, so by „0 violations and meaning kept” the adapter does worse than no rewriting. The other models have no such reading yet.
 - **0 violations is not the same as a correct rewrite.** pklint cannot see meaning. 3 answers of qwen3.5:4b with 0 violations:
 
   | Source | Answer of qwen3.5:4b | Problem |
@@ -71,7 +73,7 @@ A search of the Hugging Face Hub found no Polish controlled-language model and n
 
 Measured on 2026-11-15 with the 44 test texts and the loop of the Results section; source: `eval/results/summary.json`.
 
-- **pk-lora** lifts Qwen3.5-0.8B from M = 52.3 % to 84.1 % and the clean first answers from 40.9 % to 77.3 %, with a 26-token prompt instead of 586 tokens. Without the adapter the small model mostly copies the input (24 of 44 answers); with the adapter it rewrites (1 copy), so its chrF drops from 50.44 to 41.96, the level of qwen3.5:4b (42.24). The adapter took 13.2 minutes of CPU training on 47 sentences of legal acts.
+- **pk-lora** learned to pass the linter, not to rewrite: 10 of its 37 clean answers keep the meaning (see [Results](#results)). It lifts Qwen3.5-0.8B from M = 52.3 % to 84.1 %, Q from 43.2 % to 59.1 % and the clean first answers from 40.9 % to 77.3 %, with a 26-token prompt instead of 586 tokens. Without the adapter the small model mostly copies the input (24 of 44 answers); with the adapter it rewrites (1 copy), so its chrF drops from 50.44 to 41.96, the level of qwen3.5:4b (42.24). The adapter took 13.2 minutes of CPU training on 47 sentences of legal acts.
 - **pk-qwen** reaches the same M as qwen3.5:4b with the prompt sent by the client (93.2 %), with different answers: Ollama gave other samples for the same prompt and seed in a second run, so 1 run per model measures 1 sample per text (the difference after call 1, 81.8 % against 77.3 %, is 2 texts).
 - Ollama 0.34.1 refuses LoRA adapters (`Error: LoRA adapters are no longer supported`), so pk-lora runs through `transformers`; the speeds of the two backends are not comparable.
 
@@ -150,6 +152,7 @@ The image is published to `ghcr.io/maciejszulia/pk-rewriter` for every `v*` tag 
 - `pklint` checks only the rules a regular expression can decide. Word order (B2), nominal chains (B4), the scope of modifiers (B6), one term per concept (A1) and the two-readings test need a human. 0 violations means "no detectable violation", not "correct PK".
 - `pklint` skips quotations and code, so text inside „…” or backticks is not checked.
 - The number check compares sets of digit strings; `2.5` equals `2,5` and `02` equals `2`. A marker excuses every missing number.
+- Q asks 2 questions with a known answer per text (`probe_yes` and `probe_no` of `data/items.csv`), 1 sample each. Many of them only ask whether the text mentions the topic. The question about the disputed reading (`probe_gray`) is left out, because both answers are right. A direct question „does B say the same as A” was tried on 2026-12-25 and dropped: the judge refused 9 of 15 reference rewrites.
 - chrF compares characters, not meaning. Each test text has 2 references that pick different readings; the score uses the closer one. An answer that puts a marker in place of a guess follows PK and still loses chrF.
 - 44 texts, 1 seed, 1 run per model: 1 text equals 2.3 percentage points, and there are no confidence intervals.
 - Speed comes from a laptop that ran other programs during the evaluation; see [docs/hardware.md](docs/hardware.md).

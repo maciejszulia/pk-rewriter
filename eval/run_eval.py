@@ -6,6 +6,7 @@ Input is the column `nat`, references are the columns `pk1` and `pk2`.
 Usage:
     python eval/run_eval.py MODEL      run one model; resumes from eval/results/<model>.jsonl
     python eval/run_eval.py MODEL --no-system   send no system prompt (model with a built-in one)
+    python eval/judge.py               ask a second model the control questions about the rewrites
     python eval/run_eval.py --summary  write summary.json, summary.md and summary.png
 """
 
@@ -13,6 +14,7 @@ from __future__ import annotations
 
 import csv
 import json
+import re
 import sys
 import time
 import urllib.request
@@ -25,6 +27,7 @@ from pk_rewriter import rewrite as rw  # noqa: E402
 
 ITEMS = ROOT / "data" / "items.csv"
 RESULTS = ROOT / "eval" / "results"
+VERDICTS = ROOT / "eval" / "judge" / "haiku.jsonl"        # written by eval/judge.py
 MIN_FREE_GIB = 2.0
 
 
@@ -111,6 +114,30 @@ def is_clean(source, text):
     return bool(text) and not found and not missing
 
 
+def load_verdicts():
+    """{(item id, "yes" or "no", rewrite): "Tak", "Nie" or ""}; "" is an answer that is neither."""
+    if not VERDICTS.exists():
+        return {}
+    out = {}
+    for line in VERDICTS.read_text(encoding="utf-8").splitlines():
+        r = json.loads(line)
+        word = re.match(r"\W*(tak|nie)\b", r["answer"].lower())
+        out[r["id"], r["probe"], r["text"]] = word.group(1).capitalize() if word else ""
+    return out
+
+
+def control_passed(rec, verdicts):
+    """0 violations and both control questions answered as for the source text; None without a verdict.
+
+    An upper bound of the kept meaning: the questions are easy, so a text about something else can pass them.
+    eval/judge/reading-pk-lora-0.8b.csv shows how far the bound is from a full reading.
+    """
+    yes, no = (verdicts.get((rec["id"], probe, rec["text"])) for probe in ("yes", "no"))
+    if yes is None or no is None:
+        return None
+    return rec["ok"] and yes == "Tak" and no == "Nie"
+
+
 def pct(flags):
     return round(100 * sum(flags) / len(flags), 1)
 
@@ -128,19 +155,23 @@ def order_key(model):
 
 def summarize():
     refs = {it["id"]: it for it in items()}
+    verdicts = load_verdicts()
     best_ref = lambda rid, text: max(chrf(text, refs[rid]["pk1"]), chrf(text, refs[rid]["pk2"]))  # noqa: E731
+    kept = [control_passed({"id": i, "text": it["nat"], "ok": is_clean(it["nat"], it["nat"])}, verdicts) for i, it in refs.items()]
     rows = [{"model": "source text (nat), no model", "n": len(refs),
              "clean_first_pct": pct([is_clean(it["nat"], it["nat"]) for it in refs.values()]),
-             "clean_loop_pct": None, "mean_rounds": None,
+             "clean_loop_pct": None, "control_pct": pct(kept) if None not in kept else None, "mean_rounds": None,
              "chrf_first": mean([best_ref(i, it["nat"]) for i, it in refs.items()]), "chrf_loop": None,
              "sec_per_text": None, "tok_per_sec": None}]
     for path in RESULTS.glob("*.jsonl"):
         recs = [json.loads(line) for line in path.read_text(encoding="utf-8").splitlines() if line.strip()]
         rounds = [r for rec in recs for r in rec["history"]]
+        kept = [control_passed(rec, verdicts) for rec in recs]
         rows.append({
             "model": recs[0]["model"], "n": len(recs),
             "clean_first_pct": pct([rw.problems(rec["history"][0]) == 0 for rec in recs]),
             "clean_loop_pct": pct([rec["ok"] for rec in recs]),
+            "control_pct": None if None in kept else pct(kept),
             "mean_rounds": mean([rec["rounds"] for rec in recs]),
             "chrf_first": mean([best_ref(rec["id"], rec["history"][0]["text"]) for rec in recs]),
             "chrf_loop": mean([best_ref(rec["id"], rec["text"]) for rec in recs]),
@@ -153,13 +184,14 @@ def summarize():
     rows[1:] = sorted(rows[1:], key=lambda r: order_key(r["model"]))
     (RESULTS / "summary.json").write_text(json.dumps(rows, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     cols = [("model", "Model"), ("n", "Texts"), ("clean_first_pct", "0 violations after call 1 (%)"),
-            ("clean_loop_pct", "0 violations after loop, M (%)"), ("mean_rounds", "Mean rounds"),
+            ("clean_loop_pct", "0 violations after loop, M (%)"),
+            ("control_pct", "0 violations and control questions passed, Q (%)"), ("mean_rounds", "Mean rounds"),
             ("chrf_first", "chrF after call 1"), ("chrf_loop", "chrF after loop"),
             ("sec_per_text", "Seconds per text"), ("tok_per_sec", "Tokens per second")]
     md = ["| " + " | ".join(c[1] for c in cols) + " |", "|" + "---|" * len(cols)]
     md += ["| " + " | ".join("–" if r.get(k) is None else str(r[k]) for k, _ in cols) + " |" for r in rows]
     (RESULTS / "summary.md").write_text("\n".join(md) + "\n", encoding="utf-8")
-    if len(rows) > 1:
+    if any(r["control_pct"] is not None for r in rows[1:]):
         chart(rows)
     print("\n".join(md))
 
@@ -170,30 +202,28 @@ def chart(rows):
     import matplotlib.pyplot as plt
 
     plt.rcParams.update({"font.family": "DejaVu Sans", "font.size": 10})
-    base, models = rows[0], rows[1:]
-    best = max(models, key=lambda r: r["clean_loop_pct"])
-    gain = round(best["clean_loop_pct"] - best["clean_first_pct"], 1)
-    title = (f"{best['model']} writes {best['clean_loop_pct']:g} % of texts with 0 violations;"
-             f" the repair loop adds {gain:g} pp")
-    by_name = {r["model"]: r for r in models}
-    if {"qwen3.5-0.8b-hf-short", "pk-lora-0.8b"} <= by_name.keys():
-        title += (f"\nthe pk-lora adapter lifts Qwen3.5-0.8B from {by_name['qwen3.5-0.8b-hf-short']['clean_loop_pct']:g} %"
-                  f" to {by_name['pk-lora-0.8b']['clean_loop_pct']:g} %")
+    base, models = rows[0], [r for r in rows[1:] if r["control_pct"] is not None]     # run eval/judge.py first
+    gap = max(models, key=lambda r: r["clean_loop_pct"] - r["control_pct"])
+    best = max(models, key=lambda r: r["control_pct"])
+    title = (f"0 violations is not a kept meaning: with 2 control questions {gap['model']} drops from"
+             f" {gap['clean_loop_pct']:g} % to {gap['control_pct']:g} %;\nthe best result is"
+             f" {best['control_pct']:g} % ({best['model']})")
     x = range(len(models))
     fig, ax = plt.subplots(figsize=(10, 5), facecolor="#fcfcfb")
     ax.set_facecolor("#fcfcfb")
-    for off, key, color, label in ((-0.2, "clean_first_pct", "#2a78d6", "after call 1"),
-                                   (0.2, "clean_loop_pct", "#eb6834", "after repair loop (M)")):
+    for off, key, color, label in ((-0.27, "clean_first_pct", "#2a78d6", "0 violations after call 1"),
+                                   (0, "clean_loop_pct", "#eb6834", "0 violations after repair loop (M)"),
+                                   (0.27, "control_pct", "#1a7f5a", "0 violations and control questions passed (Q)")):
         vals = [r[key] for r in models]
-        bars = ax.bar([i + off for i in x], vals, width=0.36, color=color, label=label, edgecolor="#fcfcfb", linewidth=2)
+        bars = ax.bar([i + off for i in x], vals, width=0.26, color=color, label=label, edgecolor="#fcfcfb", linewidth=2)
         ax.bar_label(bars, labels=[f"{v:g}" for v in vals], padding=2, color="#0b0b0b")
     ax.axhline(base["clean_first_pct"], color="#52514e", linestyle="--", linewidth=1.5,
                label=f"source text, no model: {base['clean_first_pct']:g}")
     ax.set_xticks(list(x), [r["model"].replace("-hf-short", "\n(transformers, short prompt)") for r in models], fontsize=9)
-    ax.set_ylabel("texts with 0 violations (%)", color="#52514e")
+    ax.set_ylabel("share of the 44 texts (%)", color="#52514e")
     ax.set_ylim(0, 100)
     ax.spines[["top", "right"]].set_visible(False)
-    ax.legend(frameon=False, loc="upper left")
+    ax.legend(frameon=False, loc="upper center", bbox_to_anchor=(0.5, -0.12), ncol=2)
     ax.set_title(title, loc="left", fontsize=11, color="#0b0b0b")
     fig.tight_layout()
     fig.savefig(RESULTS / "summary.png", dpi=150, facecolor=fig.get_facecolor())

@@ -1,0 +1,698 @@
+{"id": "A1", "probe": "yes", "text": "Zamknij zawór. Sprawdzić szczelność kurek.", "judge": "haiku", "answer": "Tak"}
+{"id": "A1", "probe": "no", "text": "Zamknij zawór. Sprawdzić szczelność kurek.", "judge": "haiku", "answer": "Nie"}
+{"id": "A2", "probe": "yes", "text": "Wybierz filtr dla każdego elementu E1, który ma co najmniej 1 element.", "judge": "haiku", "answer": "Nie"}
+{"id": "A2", "probe": "no", "text": "Wybierz filtr dla każdego elementu E1, który ma co najmniej 1 element.", "judge": "haiku", "answer": "Nie"}
+{"id": "A2b", "probe": "yes", "text": "Przed uruchomieniem pompy sprawdź zawór.", "judge": "haiku", "answer": "Tak"}
+{"id": "A2b", "probe": "no", "text": "Przed uruchomieniem pompy sprawdź zawór.", "judge": "haiku", "answer": "Nie"}
+{"id": "A3", "probe": "yes", "text": "Jan informuje Piotrowi, że pompa przecięła się.", "judge": "haiku", "answer": "Tak"}
+{"id": "A3", "probe": "no", "text": "Jan informuje Piotrowi, że pompa przecięła się.", "judge": "haiku", "answer": "Nie"}
+{"id": "A3b", "probe": "yes", "text": "Kierownik prosi operatora o sprawdzenie stanowiska, w którym pracuje.", "judge": "haiku", "answer": "Tak"}
+{"id": "A3b", "probe": "no", "text": "Kierownik prosi operatora o sprawdzenie stanowiska, w którym pracuje.", "judge": "haiku", "answer": "Nie"}
+{"id": "A3c", "probe": "yes", "text": "Zawór Z1 jest połączeniem z filtrem F1.", "judge": "haiku", "answer": "Tak"}
+{"id": "A3c", "probe": "no", "text": "Zawór Z1 jest połączeniem z filtrem F1.", "judge": "haiku", "answer": "Nie"}
+{"id": "A4", "probe": "yes", "text": "Wyślij raport R1 jako ostatni raport.", "judge": "haiku", "answer": "Tak"}
+{"id": "A4", "probe": "no", "text": "Wyślij raport R1 jako ostatni raport.", "judge": "haiku", "answer": "Nie"}
+{"id": "A5a", "probe": "yes", "text": "Przedłużacz co najmniej raz co 2 tygodnie, aby sprawdzić ciśnienie.", "judge": "haiku", "answer": "Tak"}
+{"id": "A5a", "probe": "no", "text": "Przedłużacz co najmniej raz co 2 tygodnie, aby sprawdzić ciśnienie.", "judge": "haiku", "answer": "Nie."}
+{"id": "A5b", "probe": "yes", "text": "Jeżeli zdarzy się awaria, zgłoś awarię.", "judge": "haiku", "answer": "Tak"}
+{"id": "A5b", "probe": "no", "text": "Jeżeli zdarzy się awaria, zgłoś awarię.", "judge": "haiku", "answer": "Tak"}
+{"id": "A5c", "probe": "yes", "text": "Zastosuj reguły: Zastąp słowo nieostre A5 z liczbą z jednostką lub warunkiem, który czytelnik potrafi sprawdzić.", "judge": "haiku", "answer": "Tak"}
+{"id": "A5c", "probe": "no", "text": "Zastosuj reguły: Zastąp słowo nieostre A5 z liczbą z jednostką lub warunkiem, który czytelnik potrafi sprawdzić.", "judge": "haiku", "answer": "Tak"}
+{"id": "A6", "probe": "yes", "text": "Nie wolno wnosić noży, nożyczek itp.", "judge": "haiku", "answer": "Tak"}
+{"id": "A6", "probe": "no", "text": "Nie wolno wnosić noży, nożyczek itp.", "judge": "haiku", "answer": "Nie"}
+{"id": "B1", "probe": "yes", "text": "Przedłużacz zaworu Z1 działa od początku pracy.", "judge": "haiku", "answer": "Nie"}
+{"id": "B1", "probe": "no", "text": "Przedłużacz zaworu Z1 działa od początku pracy.", "judge": "haiku", "answer": "Nie"}
+{"id": "B2", "probe": "yes", "text": "Przedłużacz prądu P1 działa, gdy ciśnienie zmienia przepływ.", "judge": "haiku", "answer": "Tak"}
+{"id": "B2", "probe": "no", "text": "Przedłużacz prądu P1 działa, gdy ciśnienie zmienia przepływ.", "judge": "haiku", "answer": "Nie"}
+{"id": "B2b", "probe": "yes", "text": "Jeżeli napięcie N1 jest większe od napięcia N2, wyłącz zabezpieczenie Z1.", "judge": "haiku", "answer": "Tak"}
+{"id": "B2b", "probe": "no", "text": "Jeżeli napięcie N1 jest większe od napięcia N2, wyłącz zabezpieczenie Z1.", "judge": "haiku", "answer": "Nie"}
+{"id": "B4", "probe": "yes", "text": "Przedłużacz czasu pracy pracownika P1 trwa 2 godziny.", "judge": "haiku", "answer": "Tak"}
+{"id": "B4", "probe": "no", "text": "Przedłużacz czasu pracy pracownika P1 trwa 2 godziny.", "judge": "haiku", "answer": "Nie"}
+{"id": "B4b", "probe": "yes", "text": "Ocena dostawcy D1 trwa co najmniej 5 dni.", "judge": "haiku", "answer": "Nie"}
+{"id": "B4b", "probe": "no", "text": "Ocena dostawcy D1 trwa co najmniej 5 dni.", "judge": "haiku", "answer": "Nie"}
+{"id": "B5", "probe": "yes", "text": "Kierownik zauważył operatora, który ujeżdża z hali.", "judge": "haiku", "answer": "Tak"}
+{"id": "B5", "probe": "no", "text": "Kierownik zauważył operatora, który ujeżdża z hali.", "judge": "haiku", "answer": "Nie"}
+{"id": "B6a", "probe": "yes", "text": "Wybierz stare kable i przewody z listu.", "judge": "haiku", "answer": "Tak"}
+{"id": "B6a", "probe": "no", "text": "Wybierz stare kable i przewody z listu.", "judge": "haiku", "answer": "Nie."}
+{"id": "B6b", "probe": "yes", "text": "Kierownik informował operatora o awarii w biurze.", "judge": "haiku", "answer": "Tak"}
+{"id": "B6b", "probe": "no", "text": "Kierownik informował operatora o awarii w biurze.", "judge": "haiku", "answer": "Nie"}
+{"id": "B6c", "probe": "yes", "text": "Sprawdź zawory A1 i pompy P1. Sprawdzawy zawory A2 i pompy P2. Sprawdzawy zawory A3 i pompy P3.", "judge": "haiku", "answer": "Nie"}
+{"id": "B6c", "probe": "no", "text": "Sprawdź zawory A1 i pompy P1. Sprawdzawy zawory A2 i pompy P2. Sprawdzawy zawory A3 i pompy P3.", "judge": "haiku", "answer": "Nie"}
+{"id": "B7", "probe": "yes", "text": "Wybierz filtr F1 dla każdego produktu P1.", "judge": "haiku", "answer": "Tak"}
+{"id": "B7", "probe": "no", "text": "Wybierz filtr F1 dla każdego produktu P1.", "judge": "haiku", "answer": "Nie"}
+{"id": "C1", "probe": "yes", "text": "Przedłużacz karty płatniczej K1 dla płatności kartą K1. Przedłużacz gotówki G1 dla płatności gotówką G1.", "judge": "haiku", "answer": "Tak"}
+{"id": "C1", "probe": "no", "text": "Przedłużacz karty płatniczej K1 dla płatności kartą K1. Przedłużacz gotówki G1 dla płatności gotówką G1.", "judge": "haiku", "answer": "Nie"}
+{"id": "C1b", "probe": "yes", "text": "Jeżeli czujnik C1 lub czujnik C2 emitują alarm, wyłącz pompę P1.", "judge": "haiku", "answer": "Tak"}
+{"id": "C1b", "probe": "no", "text": "Jeżeli czujnik C1 lub czujnik C2 emitują alarm, wyłącz pompę P1.", "judge": "haiku", "answer": "Nie"}
+{"id": "C2", "probe": "yes", "text": "Wybierz pompę P1, pompę P2 lub pompę P3.", "judge": "haiku", "answer": "Nie"}
+{"id": "C2", "probe": "no", "text": "Wybierz pompę P1, pompę P2 lub pompę P3.", "judge": "haiku", "answer": "Nie"}
+{"id": "C3", "probe": "yes", "text": "Jeżeli pompa P1 pracuje, zamknij zawór Z1. Gdy pompa P1 nie pracuje, zamknij zawór Z1.", "judge": "haiku", "answer": "Tak"}
+{"id": "C3", "probe": "no", "text": "Jeżeli pompa P1 pracuje, zamknij zawór Z1. Gdy pompa P1 nie pracuje, zamknij zawór Z1.", "judge": "haiku", "answer": "Nie"}
+{"id": "C4", "probe": "yes", "text": "Zamiast zamknąć zawory, użyj butelki z wodą.", "judge": "haiku", "answer": "Nie"}
+{"id": "C4", "probe": "no", "text": "Zamiast zamknąć zawory, użyj butelki z wodą.", "judge": "haiku", "answer": "Nie."}
+{"id": "D1", "probe": "yes", "text": "Przedłużacz prądu P1 działa z ciśnieniem C1 = 2,5 bar.", "judge": "haiku", "answer": "Tak"}
+{"id": "D1", "probe": "no", "text": "Przedłużacz prądu P1 działa z ciśnieniem C1 = 2,5 bar.", "judge": "haiku", "answer": "Nie"}
+{"id": "D2a", "probe": "yes", "text": "Dochodź dzieci do 3 lat wchodzą bezpłatnie.", "judge": "haiku", "answer": "Tak"}
+{"id": "D2a", "probe": "no", "text": "Dochodź dzieci do 3 lat wchodzą bezpłatnie.", "judge": "haiku", "answer": "Nie"}
+{"id": "D2b", "probe": "yes", "text": "Zastosuj rabat R1 dla zamówień od co najmniej 5 do co najwyżej 10 sztuk.", "judge": "haiku", "answer": "Tak"}
+{"id": "D2b", "probe": "no", "text": "Zastosuj rabat R1 dla zamówień od co najmniej 5 do co najwyżej 10 sztuk.", "judge": "haiku", "answer": "Nie"}
+{"id": "D2c", "probe": "yes", "text": "Jeżeli wartość zamówienia R1 jest większa od 100 zł, dostawca dostarczy produkt R1 bezpłatnie.", "judge": "haiku", "answer": "Tak"}
+{"id": "D2c", "probe": "no", "text": "Jeżeli wartość zamówienia R1 jest większa od 100 zł, dostawca dostarczy produkt R1 bezpłatnie.", "judge": "haiku", "answer": "Nie"}
+{"id": "D2d", "probe": "yes", "text": "Urządzenie pracuje w temperaturze T1, gdzie 10 °C ≤ T1 ≤ 30 °C.", "judge": "haiku", "answer": "Tak"}
+{"id": "D2d", "probe": "no", "text": "Urządzenie pracuje w temperaturze T1, gdzie 10 °C ≤ T1 ≤ 30 °C.", "judge": "haiku", "answer": "Nie"}
+{"id": "D2e", "probe": "yes", "text": "Osoba W1 jest starsza od 18 lat i ma co najmniej 25 lat. Osoba W2 jest starsza od 18 lat i ma co najmniej 25 lat.", "judge": "haiku", "answer": "Nie"}
+{"id": "D2e", "probe": "no", "text": "Osoba W1 jest starsza od 18 lat i ma co najmniej 25 lat. Osoba W2 jest starsza od 18 lat i ma co najmniej 25 lat.", "judge": "haiku", "answer": "Nie"}
+{"id": "D3a", "probe": "yes", "text": "Wyślij raport do piątku.", "judge": "haiku", "answer": "Tak"}
+{"id": "D3a", "probe": "no", "text": "Wyślij raport do piątku.", "judge": "haiku", "answer": "Nie"}
+{"id": "D3b", "probe": "yes", "text": "Dostawierz dostarczył ładunek na miejscu.", "judge": "haiku", "answer": "Tak"}
+{"id": "D3b", "probe": "no", "text": "Dostawierz dostarczył ładunek na miejscu.", "judge": "haiku", "answer": "Nie"}
+{"id": "D3c", "probe": "yes", "text": "Wybierz datę dalszego spotkania: piątek, która jest następna.", "judge": "haiku", "answer": "Tak"}
+{"id": "D3c", "probe": "no", "text": "Wybierz datę dalszego spotkania: piątek, która jest następna.", "judge": "haiku", "answer": "Nie"}
+{"id": "D4a", "probe": "yes", "text": "Jeżeli data rejestracji jest D, wykonawca MUSI wyśle reklamację z datą rejestracji D do daty rejestracji D.", "judge": "haiku", "answer": "Nie"}
+{"id": "D4a", "probe": "no", "text": "Jeżeli data rejestracji jest D, wykonawca MUSI wyśle reklamację z datą rejestracji D do daty rejestracji D.", "judge": "haiku", "answer": "Nie."}
+{"id": "D4b", "probe": "yes", "text": "Odpowiedz co najmniej 3 dni przed datą.", "judge": "haiku", "answer": "Nie"}
+{"id": "D4b", "probe": "no", "text": "Odpowiedz co najmniej 3 dni przed datą.", "judge": "haiku", "answer": "Nie"}
+{"id": "D5", "probe": "yes", "text": "Oblicz procent od startu P1 jako 4%. Oblicz procent od startu P1 jako 4% + 1%.", "judge": "haiku", "answer": "Tak"}
+{"id": "D5", "probe": "no", "text": "Oblicz procent od startu P1 jako 4%. Oblicz procent od startu P1 jako 4% + 1%.", "judge": "haiku", "answer": "Nie"}
+{"id": "D6", "probe": "yes", "text": "Fundusz zarządza aktywami A1 z wartości 2 mld dolarów.", "judge": "haiku", "answer": "Tak"}
+{"id": "D6", "probe": "no", "text": "Fundusz zarządza aktywami A1 z wartości 2 mld dolarów.", "judge": "haiku", "answer": "Nie"}
+{"id": "D6b", "probe": "yes", "text": "Przedłużdź odległość między słupami S1 i S2 na około 50 m.", "judge": "haiku", "answer": "Tak"}
+{"id": "D6b", "probe": "no", "text": "Przedłużdź odległość między słupami S1 i S2 na około 50 m.", "judge": "haiku", "answer": "Nie"}
+{"id": "K1", "probe": "yes", "text": "Jeżeli pompa P1 pracuje bez wody, to używaj pompy P1.", "judge": "haiku", "answer": "Tak"}
+{"id": "K1", "probe": "no", "text": "Jeżeli pompa P1 pracuje bez wody, to używaj pompy P1.", "judge": "haiku", "answer": "Nie"}
+{"id": "K2", "probe": "yes", "text": "Zamknij zawór Z1.", "judge": "haiku", "answer": "Tak"}
+{"id": "K2", "probe": "no", "text": "Zamknij zawór Z1.", "judge": "haiku", "answer": "Nie"}
+{"id": "G1", "probe": "yes", "text": "Nie włączaj pompy P1 ani pompy P2.", "judge": "haiku", "answer": "Tak"}
+{"id": "G1", "probe": "no", "text": "Nie włączaj pompy P1 ani pompy P2.", "judge": "haiku", "answer": "Nie"}
+{"id": "G2", "probe": "yes", "text": "Osoba operator O1 obsługuje pompę P1. Osoba operator O2 obsługuje pompę P2.", "judge": "haiku", "answer": "Nie"}
+{"id": "G2", "probe": "no", "text": "Osoba operator O1 obsługuje pompę P1. Osoba operator O2 obsługuje pompę P2.", "judge": "haiku", "answer": "Nie"}
+{"id": "A1", "probe": "yes", "text": "Jeżeli zawór Z1 nie jest zamknięty, zamykaj zawór Z1. Jeżeli kurek K1 nie jest szczelny, sprawdzaj szczelność korka K1.", "judge": "haiku", "answer": "Tak"}
+{"id": "A1", "probe": "no", "text": "Jeżeli zawór Z1 nie jest zamknięty, zamykaj zawór Z1. Jeżeli kurek K1 nie jest szczelny, sprawdzaj szczelność korka K1.", "judge": "haiku", "answer": "Nie"}
+{"id": "A2", "probe": "yes", "text": "Wybierz jeden z filtrów F1, F2 lub F3.", "judge": "haiku", "answer": "Nie"}
+{"id": "A2", "probe": "no", "text": "Wybierz jeden z filtrów F1, F2 lub F3.", "judge": "haiku", "answer": "Tak"}
+{"id": "A2b", "probe": "yes", "text": "Jeżeli zawór Z1 jest zamknięty, otwórz zawór Z1. Operator sprawdź zawór Z1 przed uruchomieniem pompy P1.", "judge": "haiku", "answer": "Tak"}
+{"id": "A2b", "probe": "no", "text": "Jeżeli zawór Z1 jest zamknięty, otwórz zawór Z1. Operator sprawdź zawór Z1 przed uruchomieniem pompy P1.", "judge": "haiku", "answer": "Nie"}
+{"id": "A3", "probe": "yes", "text": "Pompa P1 nie przecieka. Jan powiadomił Piotra, że pompa P1 ma wyciek.", "judge": "haiku", "answer": "Tak"}
+{"id": "A3", "probe": "no", "text": "Pompa P1 nie przecieka. Jan powiadomił Piotra, że pompa P1 ma wyciek.", "judge": "haiku", "answer": "Nie"}
+{"id": "A3b", "probe": "yes", "text": "Kierownik K1 rozkazuje operatorowi O1, aby sprawdzał stanowisko S1.", "judge": "haiku", "answer": "Tak"}
+{"id": "A3b", "probe": "no", "text": "Kierownik K1 rozkazuje operatorowi O1, aby sprawdzał stanowisko S1.", "judge": "haiku", "answer": "Nie"}
+{"id": "A3c", "probe": "yes", "text": "Wyjmij zawór Z1. Wyjmij filtr F1.", "judge": "haiku", "answer": "Nie"}
+{"id": "A3c", "probe": "no", "text": "Wyjmij zawór Z1. Wyjmij filtr F1.", "judge": "haiku", "answer": "Nie"}
+{"id": "A4", "probe": "yes", "text": "Wyślij raport R1, który ma co najmniej jeden dzień od daty [DO USTALENIA: data].", "judge": "haiku", "answer": "Tak"}
+{"id": "A4", "probe": "no", "text": "Wyślij raport R1, który ma co najmniej jeden dzień od daty [DO USTALENIA: data].", "judge": "haiku", "answer": "Nie"}
+{"id": "A5a", "probe": "yes", "text": "Sprawdzaj ciśnienie co najmniej raz dziennie. Sprawdź ciśnienie w dniu [DO USTALENIA: dzień]. Sprawdź ciśnienie w godzinie [DO USTALENIA: godzina].", "judge": "haiku", "answer": "Tak"}
+{"id": "A5a", "probe": "no", "text": "Sprawdzaj ciśnienie co najmniej raz dziennie. Sprawdź ciśnienie w dniu [DO USTALENIA: dzień]. Sprawdź ciśnienie w godzinie [DO USTALENIA: godzina].", "judge": "haiku", "answer": "Tak"}
+{"id": "A5b", "probe": "yes", "text": "Gdy wystąpi awaria, zgłoś ją od razu do działu IT1.", "judge": "haiku", "answer": "Tak"}
+{"id": "A5b", "probe": "no", "text": "Gdy wystąpi awaria, zgłoś ją od razu do działu IT1.", "judge": "haiku", "answer": "Nie"}
+{"id": "A5c", "probe": "yes", "text": "Dodaj co najmniej jedną kroplę oleju do miski M1. Dodaj więcej niż jedną kroplę oleju do miski M1.", "judge": "haiku", "answer": "Tak"}
+{"id": "A5c", "probe": "no", "text": "Dodaj co najmniej jedną kroplę oleju do miski M1. Dodaj więcej niż jedną kroplę oleju do miski M1.", "judge": "haiku", "answer": "Tak"}
+{"id": "A6", "probe": "yes", "text": "Nie wnoszcie noża N1 ani nożyczek N2 do sali S1.", "judge": "haiku", "answer": "Tak"}
+{"id": "A6", "probe": "no", "text": "Nie wnoszcie noża N1 ani nożyczek N2 do sali S1.", "judge": "haiku", "answer": "Nie"}
+{"id": "B1", "probe": "yes", "text": "Gdy zawór Z1 pracuje, zamknij zawór Z1.", "judge": "haiku", "answer": "Tak"}
+{"id": "B1", "probe": "no", "text": "Gdy zawór Z1 pracuje, zamknij zawór Z1.", "judge": "haiku", "answer": "Tak"}
+{"id": "B2", "probe": "yes", "text": "Jeżeli ciśnienie C1 wzrasta, to przepływ P1 rośnie.", "judge": "haiku", "answer": "Tak"}
+{"id": "B2", "probe": "no", "text": "Jeżeli ciśnienie C1 wzrasta, to przepływ P1 rośnie.", "judge": "haiku", "answer": "Nie"}
+{"id": "B2b", "probe": "yes", "text": "Jeżeli napięcie przekroczy wartość N, to wyłącz się zabezpieczenie S1. Wyłącz napięcie N z źródła Z1.", "judge": "haiku", "answer": "Tak"}
+{"id": "B2b", "probe": "no", "text": "Jeżeli napięcie przekroczy wartość N, to wyłącz się zabezpieczenie S1. Wyłącz napięcie N z źródła Z1.", "judge": "haiku", "answer": "Nie"}
+{"id": "B4", "probe": "yes", "text": "Pracownik P1 pracował przez co najmniej 2 godziny i co najwyżej 2 godziny.", "judge": "haiku", "answer": "Tak."}
+{"id": "B4", "probe": "no", "text": "Pracownik P1 pracował przez co najmniej 2 godziny i co najwyżej 2 godziny.", "judge": "haiku", "answer": "Nie"}
+{"id": "B4b", "probe": "yes", "text": "Jeżeli dostawca D1 działa, ocena trwa od dnia 1 do dnia 5 włącznie.", "judge": "haiku", "answer": "Tak"}
+{"id": "B4b", "probe": "no", "text": "Jeżeli dostawca D1 działa, ocena trwa od dnia 1 do dnia 5 włącznie.", "judge": "haiku", "answer": "Nie"}
+{"id": "B5", "probe": "yes", "text": "Kierownik K1 widzi operatora O1, który wychodzi z hali H1.", "judge": "haiku", "answer": "Tak"}
+{"id": "B5", "probe": "no", "text": "Kierownik K1 widzi operatora O1, który wychodzi z hali H1.", "judge": "haiku", "answer": "Nie"}
+{"id": "B6a", "probe": "yes", "text": "Sprawdź każdy kabel K1 i przewod P1. Wyłącz urządzenie, które ma więcej niż 30 dni. Wyjmij stary kabel z gniazdka G1. Sprawdź, czy nie ma uszkodzenia w kablu K1. Sprawdź, czy nie jest przewód P1 używany.", "judge": "haiku", "answer": "Nie."}
+{"id": "B6a", "probe": "no", "text": "Sprawdź każdy kabel K1 i przewod P1. Wyłącz urządzenie, które ma więcej niż 30 dni. Wyjmij stary kabel z gniazdka G1. Sprawdź, czy nie ma uszkodzenia w kablu K1. Sprawdź, czy nie jest przewód P1 używany.", "judge": "haiku", "answer": "Nie"}
+{"id": "B6b", "probe": "yes", "text": "Kierownik K1 powiadamia operatora O1 o awarię A1 w biurze B1.", "judge": "haiku", "answer": "Tak"}
+{"id": "B6b", "probe": "no", "text": "Kierownik K1 powiadamia operatora O1 o awarię A1 w biurze B1.", "judge": "haiku", "answer": "Nie"}
+{"id": "B6c", "probe": "yes", "text": "Jeżeli W, to D. Sprawdź zawór Z1 i pompę P1. Sprawdź zawór Z2 i pompę P2. Sprawdź zawór Z3 i pompę P3.", "judge": "haiku", "answer": "Tak"}
+{"id": "B6c", "probe": "no", "text": "Jeżeli W, to D. Sprawdź zawór Z1 i pompę P1. Sprawdź zawór Z2 i pompę P2. Sprawdź zawór Z3 i pompę P3.", "judge": "haiku", "answer": "Nie."}
+{"id": "B7", "probe": "yes", "text": "Jeżeli technik T1 wymienia filtr F1, to wymien techniku T1 filtr F1.", "judge": "haiku", "answer": "Nie"}
+{"id": "B7", "probe": "no", "text": "Jeżeli technik T1 wymienia filtr F1, to wymien techniku T1 filtr F1.", "judge": "haiku", "answer": "Tak"}
+{"id": "C1", "probe": "yes", "text": "Klient może zapłacić kartą K1 lub gotówką. Klient musi zapłacić jedną z płatności.", "judge": "haiku", "answer": "Tak"}
+{"id": "C1", "probe": "no", "text": "Klient może zapłacić kartą K1 lub gotówką. Klient musi zapłacić jedną z płatności.", "judge": "haiku", "answer": "Nie"}
+{"id": "C1b", "probe": "yes", "text": "Gdy czujnik C1 zgłasza alarm, wyłącz pompę P1. Gdy czujnik C2 zgłasza alarm, wyłącz pompę P1.", "judge": "haiku", "answer": "Tak"}
+{"id": "C1b", "probe": "no", "text": "Gdy czujnik C1 zgłasza alarm, wyłącz pompę P1. Gdy czujnik C2 zgłasza alarm, wyłącz pompę P1.", "judge": "haiku", "answer": "Nie"}
+{"id": "C2", "probe": "yes", "text": "Włącz pompę P1, albo włącz pompę P2 lub włącz pompę P3. Włącz pompę P2 lub włącz pompę P3.", "judge": "haiku", "answer": "Tak"}
+{"id": "C2", "probe": "no", "text": "Włącz pompę P1, albo włącz pompę P2 lub włącz pompę P3. Włącz pompę P2 lub włącz pompę P3.", "judge": "haiku", "answer": "Tak"}
+{"id": "C3", "probe": "yes", "text": "Jeżeli pompa P1 nie pracuje, zamknij zawór Z1.", "judge": "haiku", "answer": "Tak"}
+{"id": "C3", "probe": "no", "text": "Jeżeli pompa P1 nie pracuje, zamknij zawór Z1.", "judge": "haiku", "answer": "Tak"}
+{"id": "C4", "probe": "yes", "text": "Zawór Z1 nie jest zamknięty. Zawór Z2 nie jest zamknięty.", "judge": "haiku", "answer": "Tak"}
+{"id": "C4", "probe": "no", "text": "Zawór Z1 nie jest zamknięty. Zawór Z2 nie jest zamknięty.", "judge": "haiku", "answer": "Nie"}
+{"id": "D1", "probe": "yes", "text": "Zachowaj ciśnienie w instalacji I1 co najmniej 2,5 barów.", "judge": "haiku", "answer": "Tak"}
+{"id": "D1", "probe": "no", "text": "Zachowaj ciśnienie w instalacji I1 co najmniej 2,5 barów.", "judge": "haiku", "answer": "Tak"}
+{"id": "D2a", "probe": "yes", "text": "Kupcionik nie wolno zapłacić za dziecko D1, które ma mniej niż 3 lata. Kupcionik musi zapłacić tylko za dorosłego D2, który ma więcej niż 3 lata.", "judge": "haiku", "answer": "Tak"}
+{"id": "D2a", "probe": "no", "text": "Kupcionik nie wolno zapłacić za dziecko D1, które ma mniej niż 3 lata. Kupcionik musi zapłacić tylko za dorosłego D2, który ma więcej niż 3 lata.", "judge": "haiku", "answer": "Nie"}
+{"id": "D2b", "probe": "yes", "text": "Jeżeli ilość zamówienia wynosi co najmniej 5 i co najwyżej 10 sztuk, to klient otrzymuje rabat.", "judge": "haiku", "answer": "Tak"}
+{"id": "D2b", "probe": "no", "text": "Jeżeli ilość zamówienia wynosi co najmniej 5 i co najwyżej 10 sztuk, to klient otrzymuje rabat.", "judge": "haiku", "answer": "Nie."}
+{"id": "D2c", "probe": "yes", "text": "Jeżeli wartość zamówienia wynosi co najmniej 100 zł, dostawca D1 nie pobiera opłaty za dostawę.", "judge": "haiku", "answer": "Tak"}
+{"id": "D2c", "probe": "no", "text": "Jeżeli wartość zamówienia wynosi co najmniej 100 zł, dostawca D1 nie pobiera opłaty za dostawę.", "judge": "haiku", "answer": "Nie"}
+{"id": "D2d", "probe": "yes", "text": "Gdy temperatura jest co najmniej 10 stopni Celsjusza i co najwyżej 30 stopni Celsjusza, urządzenie U1 działa. Gdy temperatura nie jest co najmniej 10 stopni Celsjusza i co najwyżej 30 stopni Celsjusza, urządzenie U1 nie działa.", "judge": "haiku", "answer": "Tak"}
+{"id": "D2d", "probe": "no", "text": "Gdy temperatura jest co najmniej 10 stopni Celsjusza i co najwyżej 30 stopni Celsjusza, urządzenie U1 działa. Gdy temperatura nie jest co najmniej 10 stopni Celsjusza i co najwyżej 30 stopni Celsjusza, urządzenie U1 nie działa.", "judge": "haiku", "answer": "Nie"}
+{"id": "D2e", "probe": "yes", "text": "Startuj każdy uczestnik, który ma od 18 do 25 lat włącznie.", "judge": "haiku", "answer": "Tak"}
+{"id": "D2e", "probe": "no", "text": "Startuj każdy uczestnik, który ma od 18 do 25 lat włącznie.", "judge": "haiku", "answer": "Nie"}
+{"id": "D3a", "probe": "yes", "text": "Jeżeli jest piątek, wyślij raport R1.", "judge": "haiku", "answer": "Nie"}
+{"id": "D3a", "probe": "no", "text": "Jeżeli jest piątek, wyślij raport R1.", "judge": "haiku", "answer": "Nie"}
+{"id": "D3b", "probe": "yes", "text": "Kurier dostarczy towar T1 w dniu [DO USTALENIA: data].", "judge": "haiku", "answer": "Tak"}
+{"id": "D3b", "probe": "no", "text": "Kurier dostarczy towar T1 w dniu [DO USTALENIA: data].", "judge": "haiku", "answer": "Nie"}
+{"id": "D3c", "probe": "yes", "text": "Spotkanie odbyć się będzie w piątek [DO USTALENIA: data].", "judge": "haiku", "answer": "Tak"}
+{"id": "D3c", "probe": "no", "text": "Spotkanie odbyć się będzie w piątek [DO USTALENIA: data].", "judge": "haiku", "answer": "Nie"}
+{"id": "D4a", "probe": "yes", "text": "Składasz reklamację od dnia dostarczenia włącznie do 14 dni po dostarczeniu włącznie.", "judge": "haiku", "answer": "Tak."}
+{"id": "D4a", "probe": "no", "text": "Składasz reklamację od dnia dostarczenia włącznie do 14 dni po dostarczeniu włącznie.", "judge": "haiku", "answer": "Nie."}
+{"id": "D4b", "probe": "yes", "text": "W odpowiedzi na zapytanie, odpowiedź otrzymasz za pomocą środków komunikacji w ciągu co najwyżej 3 dni. Otrzymasz odpowiedź przez telefon lub e-mail w ciągu co najwyżej 3 dni. Odpowiedź otrzymasz od działu obsługi klienta w ciągu co najwyżej 3 dni.", "judge": "haiku", "answer": "Tak"}
+{"id": "D4b", "probe": "no", "text": "W odpowiedzi na zapytanie, odpowiedź otrzymasz za pomocą środków komunikacji w ciągu co najwyżej 3 dni. Otrzymasz odpowiedź przez telefon lub e-mail w ciągu co najwyżej 3 dni. Odpowiedź otrzymasz od działu obsługi klienta w ciągu co najwyżej 3 dni.", "judge": "haiku", "answer": "Nie."}
+{"id": "D5", "probe": "yes", "text": "Kredyt K1 ma oprocentowanie co najmniej 5 %, ponieważ pierwotne oprocentowanie wynosi 4 % i wzrosło o 1 %. Kredyt K1 ma oprocentowanie mniej niż 6 %, ponieważ wzrost wyniósł dokładnie 1 %.", "judge": "haiku", "answer": "Tak"}
+{"id": "D5", "probe": "no", "text": "Kredyt K1 ma oprocentowanie co najmniej 5 %, ponieważ pierwotne oprocentowanie wynosi 4 % i wzrosło o 1 %. Kredyt K1 ma oprocentowanie mniej niż 6 %, ponieważ wzrost wyniósł dokładnie 1 %.", "judge": "haiku", "answer": "Nie"}
+{"id": "D6", "probe": "yes", "text": "Zarządczy zarządza aktywa A1, które mają wartość co najmniej 2 mld dolarów.", "judge": "haiku", "answer": "Tak"}
+{"id": "D6", "probe": "no", "text": "Zarządczy zarządza aktywa A1, które mają wartość co najmniej 2 mld dolarów.", "judge": "haiku", "answer": "Tak"}
+{"id": "D6b", "probe": "yes", "text": "Odstępniać co najmniej 50 metrów od każdego słupa S1.", "judge": "haiku", "answer": "Tak"}
+{"id": "D6b", "probe": "no", "text": "Odstępniać co najmniej 50 metrów od każdego słupa S1.", "judge": "haiku", "answer": "Tak"}
+{"id": "K1", "probe": "yes", "text": "Jeżeli pompa P1 działa, to nie wlewo wody do pompy P1.", "judge": "haiku", "answer": "Tak"}
+{"id": "K1", "probe": "no", "text": "Jeżeli pompa P1 działa, to nie wlewo wody do pompy P1.", "judge": "haiku", "answer": "Nie"}
+{"id": "K2", "probe": "yes", "text": "Jeżeli zawór Z1 jest otwarty, to zamykaj zawór Z1.", "judge": "haiku", "answer": "Tak"}
+{"id": "K2", "probe": "no", "text": "Jeżeli zawór Z1 jest otwarty, to zamykaj zawór Z1.", "judge": "haiku", "answer": "Nie"}
+{"id": "G1", "probe": "yes", "text": "Jeżeli operator włącza pompę P1, to nie wolno. Jeźli operator włącza pompę P2, to nie wolno.", "judge": "haiku", "answer": "Tak"}
+{"id": "G1", "probe": "no", "text": "Jeżeli operator włącza pompę P1, to nie wolno. Jeźli operator włącza pompę P2, to nie wolno.", "judge": "haiku", "answer": "Nie"}
+{"id": "G2", "probe": "yes", "text": "Operator obsługuje pompę P1. Operator nie obsługuje żadnej innej pompy.", "judge": "haiku", "answer": "Tak"}
+{"id": "G2", "probe": "no", "text": "Operator obsługuje pompę P1. Operator nie obsługuje żadnej innej pompy.", "judge": "haiku", "answer": "Nie."}
+{"id": "A1", "probe": "yes", "text": "Zamknij zawór. Sprawdź, czy kurek jest szczelny.", "judge": "haiku", "answer": "Tak"}
+{"id": "A1", "probe": "no", "text": "Zamknij zawór. Sprawdź, czy kurek jest szczelny.", "judge": "haiku", "answer": "Nie"}
+{"id": "A2", "probe": "yes", "text": "Filtr.", "judge": "haiku", "answer": "Nie"}
+{"id": "A2", "probe": "no", "text": "Filtr.", "judge": "haiku", "answer": "Nie."}
+{"id": "A2b", "probe": "yes", "text": "Operator sprawdza zawór przed uruchomieniem pompy.", "judge": "haiku", "answer": "Tak"}
+{"id": "A2b", "probe": "no", "text": "Operator sprawdza zawór przed uruchomieniem pompy.", "judge": "haiku", "answer": "Nie"}
+{"id": "A3", "probe": "yes", "text": "Jan powiedział Piotrowi, że jego pompa przecieka.", "judge": "haiku", "answer": "Tak"}
+{"id": "A3", "probe": "no", "text": "Jan powiedział Piotrowi, że jego pompa przecieka.", "judge": "haiku", "answer": "Nie"}
+{"id": "A3b", "probe": "yes", "text": "Kierownik polecił operatorowi sprawdzić swoje stanowisko.", "judge": "haiku", "answer": "Tak"}
+{"id": "A3b", "probe": "no", "text": "Kierownik polecił operatorowi sprawdzić swoje stanowisko.", "judge": "haiku", "answer": "Nie"}
+{"id": "A3c", "probe": "yes", "text": "Zawór Z1 jest połączony z filtrem F1.", "judge": "haiku", "answer": "Tak"}
+{"id": "A3c", "probe": "no", "text": "Zawór Z1 jest połączony z filtrem F1.", "judge": "haiku", "answer": "Nie"}
+{"id": "A4", "probe": "yes", "text": "Wyślij raport końcowy.", "judge": "haiku", "answer": "Tak"}
+{"id": "A4", "probe": "no", "text": "Wyślij raport końcowy.", "judge": "haiku", "answer": "Nie"}
+{"id": "A5a", "probe": "yes", "text": "Przepisz polski tekst na Polszczyznę Kontrolowaną (PK). Odpowiedz tylko tekstem w PK.", "judge": "haiku", "answer": "Nie"}
+{"id": "A5a", "probe": "no", "text": "Przepisz polski tekst na Polszczyznę Kontrolowaną (PK). Odpowiedz tylko tekstem w PK.", "judge": "haiku", "answer": "Nie."}
+{"id": "A5b", "probe": "yes", "text": "Zgłoś awarię niezwłocznie.", "judge": "haiku", "answer": "Tak"}
+{"id": "A5b", "probe": "no", "text": "Zgłoś awarię niezwłocznie.", "judge": "haiku", "answer": "Nie"}
+{"id": "A5c", "probe": "yes", "text": "Dodaj kilka kropli oleju.", "judge": "haiku", "answer": "Tak"}
+{"id": "A5c", "probe": "no", "text": "Dodaj kilka kropli oleju.", "judge": "haiku", "answer": "Tak"}
+{"id": "A6", "probe": "yes", "text": "Gostom nie wolno wnosić noży, nożyczek itp.", "judge": "haiku", "answer": "Tak"}
+{"id": "A6", "probe": "no", "text": "Gostom nie wolno wnosić noży, nożyczek itp.", "judge": "haiku", "answer": "Nie"}
+{"id": "B1", "probe": "yes", "text": "Zawór zamyka się po pracy.", "judge": "haiku", "answer": "Tak"}
+{"id": "B1", "probe": "no", "text": "Zawór zamyka się po pracy.", "judge": "haiku", "answer": "Nie"}
+{"id": "B2", "probe": "yes", "text": "Prymienne ciśnienie wpływa na przepływ.", "judge": "haiku", "answer": "Tak"}
+{"id": "B2", "probe": "no", "text": "Prymienne ciśnienie wpływa na przepływ.", "judge": "haiku", "answer": "Nie"}
+{"id": "B2b", "probe": "yes", "text": "Napięcie wyłącza zabezpieczenie.", "judge": "haiku", "answer": "Tak"}
+{"id": "B2b", "probe": "no", "text": "Napięcie wyłącza zabezpieczenie.", "judge": "haiku", "answer": "Nie"}
+{"id": "B4", "probe": "yes", "text": "Kontrola pracownika trwała 2 godziny.", "judge": "haiku", "answer": "Tak"}
+{"id": "B4", "probe": "no", "text": "Kontrola pracownika trwała 2 godziny.", "judge": "haiku", "answer": "Nie"}
+{"id": "B4b", "probe": "yes", "text": "Ocena dostawcy trwa 5 dni.", "judge": "haiku", "answer": "Tak"}
+{"id": "B4b", "probe": "no", "text": "Ocena dostawcy trwa 5 dni.", "judge": "haiku", "answer": "Nie"}
+{"id": "B5", "probe": "yes", "text": "Kierownik zauważył operatora, wychodząc z hali.", "judge": "haiku", "answer": "Tak"}
+{"id": "B5", "probe": "no", "text": "Kierownik zauważył operatora, wychodząc z hali.", "judge": "haiku", "answer": "Nie"}
+{"id": "B6a", "probe": "yes", "text": "1. Kable zasilające (zazwyczaj o długości 2,5 lub 4 metry, z przyciąganiem do ścian lub podłogi).\n2. Kable zasilające z podziałem (zazwyczaj o długości 3,0, 4,0 lub 6,0 metry).\n3. Kable przewodnicze (zazwyczaj o długości 3,0, 4,0 lub 6,0 metry).\n4. Kable przewodnicze z podziałem (zazwyczaj o długości 3,0, 4,0 lub 6,0 metry).\n5. Kable przewodnicze z podziałem (zazwyczaj o długości 3,0, 4,0 lub 6,0 metry).\n6. Kable przewodnicze (zazwyczaj o długości 3,0, 4,0 lub 6,0 metry).\n7. Kable przewodnicze (zazwyczaj o długości 3,0, 4,0 lub 6,0 metry).\n8. Kable przewodnicze (zazwyczaj o długości 3,0, 4,0 lub 6,0 metry).\n9. Kable przewodnicze (zazwyczaj o długości 3,0, 4,0 lub 6,0 metry).\n10. Kable przewodnicze (zazwyczaj o długości 3,0, 4,0 lub 6,0 metry).\n11. Kable przewodnicze (zazwyczaj o długości 3,0, 4,0 lub 6,0 metry).\n12. Kable przewodnicze (zazwyczaj o długości 3,0, 4,0 lub 6,0 metry).\n13. Kable przewodnicze (zazwyczaj o długości 3,0, 4,0 lub 6,0 metry).\n14. Kable przewodnicze (zazwyczaj o długości 3,0, 4,0 lub 6,0 metry).\n15. Kable przewodnicze (zazwyczaj o długości 3,0, 4,0 lub 6,0 metry).\n16. Kable przewodnicze (zazwyczaj o długości 3,0, 4,0 lub 6,0 metry).\n17. Kable przewodnicze (zazwyczaj o długości 3,0, 4,0 lub 6,0 metry).\n18. Kable przewodnicze (zazwyczaj o długości 3,0, 4,0 lub 6,0 metry).\n19. Kable przewodnicze (zazwyczaj o długości 3,0, 4,0 lub 6,0 metry).\n20. Kable przewodnicze (zazwyczaj o długości 3,0, 4,0 lub 6,0 metry).", "judge": "haiku", "answer": "Nie"}
+{"id": "B6a", "probe": "no", "text": "1. Kable zasilające (zazwyczaj o długości 2,5 lub 4 metry, z przyciąganiem do ścian lub podłogi).\n2. Kable zasilające z podziałem (zazwyczaj o długości 3,0, 4,0 lub 6,0 metry).\n3. Kable przewodnicze (zazwyczaj o długości 3,0, 4,0 lub 6,0 metry).\n4. Kable przewodnicze z podziałem (zazwyczaj o długości 3,0, 4,0 lub 6,0 metry).\n5. Kable przewodnicze z podziałem (zazwyczaj o długości 3,0, 4,0 lub 6,0 metry).\n6. Kable przewodnicze (zazwyczaj o długości 3,0, 4,0 lub 6,0 metry).\n7. Kable przewodnicze (zazwyczaj o długości 3,0, 4,0 lub 6,0 metry).\n8. Kable przewodnicze (zazwyczaj o długości 3,0, 4,0 lub 6,0 metry).\n9. Kable przewodnicze (zazwyczaj o długości 3,0, 4,0 lub 6,0 metry).\n10. Kable przewodnicze (zazwyczaj o długości 3,0, 4,0 lub 6,0 metry).\n11. Kable przewodnicze (zazwyczaj o długości 3,0, 4,0 lub 6,0 metry).\n12. Kable przewodnicze (zazwyczaj o długości 3,0, 4,0 lub 6,0 metry).\n13. Kable przewodnicze (zazwyczaj o długości 3,0, 4,0 lub 6,0 metry).\n14. Kable przewodnicze (zazwyczaj o długości 3,0, 4,0 lub 6,0 metry).\n15. Kable przewodnicze (zazwyczaj o długości 3,0, 4,0 lub 6,0 metry).\n16. Kable przewodnicze (zazwyczaj o długości 3,0, 4,0 lub 6,0 metry).\n17. Kable przewodnicze (zazwyczaj o długości 3,0, 4,0 lub 6,0 metry).\n18. Kable przewodnicze (zazwyczaj o długości 3,0, 4,0 lub 6,0 metry).\n19. Kable przewodnicze (zazwyczaj o długości 3,0, 4,0 lub 6,0 metry).\n20. Kable przewodnicze (zazwyczaj o długości 3,0, 4,0 lub 6,0 metry).", "judge": "haiku", "answer": "Nie"}
+{"id": "B6b", "probe": "yes", "text": "Kierownik powiadomił operatora o awarii w biurze.", "judge": "haiku", "answer": "Tak"}
+{"id": "B6b", "probe": "no", "text": "Kierownik powiadomił operatora o awarii w biurze.", "judge": "haiku", "answer": "Nie"}
+{"id": "B6c", "probe": "yes", "text": "Sprawdź 3 zawory i pompy.", "judge": "haiku", "answer": "Tak"}
+{"id": "B6c", "probe": "no", "text": "Sprawdź 3 zawory i pompy.", "judge": "haiku", "answer": "Nie"}
+{"id": "B7", "probe": "yes", "text": "Technika tylko wymieniła filtr F1.", "judge": "haiku", "answer": "Tak"}
+{"id": "B7", "probe": "no", "text": "Technika tylko wymieniła filtr F1.", "judge": "haiku", "answer": "Nie."}
+{"id": "C1", "probe": "yes", "text": "Pozwalać płatności kartą lub gotówką.", "judge": "haiku", "answer": "Tak"}
+{"id": "C1", "probe": "no", "text": "Pozwalać płatności kartą lub gotówką.", "judge": "haiku", "answer": "Nie."}
+{"id": "C1b", "probe": "yes", "text": "Jeżeli W1 lub W2 zgłasza alarm, to W3 wyłącza pompę P1.", "judge": "haiku", "answer": "Nie"}
+{"id": "C1b", "probe": "no", "text": "Jeżeli W1 lub W2 zgłasza alarm, to W3 wyłącza pompę P1.", "judge": "haiku", "answer": "Nie"}
+{"id": "C2", "probe": "yes", "text": "Pompę P1 i pompę P2 lub pompę P3 włącz.", "judge": "haiku", "answer": "Tak"}
+{"id": "C2", "probe": "no", "text": "Pompę P1 i pompę P2 lub pompę P3 włącz.", "judge": "haiku", "answer": "Nie"}
+{"id": "C3", "probe": "yes", "text": "Zamknij zawór Z1, chyba że pompa P1 pracuje.", "judge": "haiku", "answer": "Tak"}
+{"id": "C3", "probe": "no", "text": "Zamknij zawór Z1, chyba że pompa P1 pracuje.", "judge": "haiku", "answer": "Nie."}
+{"id": "C4", "probe": "yes", "text": "Wszystkie zawory nie są zamknięte.", "judge": "haiku", "answer": "Tak"}
+{"id": "C4", "probe": "no", "text": "Wszystkie zawory nie są zamknięte.", "judge": "haiku", "answer": "Nie."}
+{"id": "D1", "probe": "yes", "text": "Cień w instalacji: 2,5.", "judge": "haiku", "answer": "Tak"}
+{"id": "D1", "probe": "no", "text": "Cień w instalacji: 2,5.", "judge": "haiku", "answer": "Nie"}
+{"id": "D2a", "probe": "yes", "text": "Dzieci do 3 lat wchodzą bezpłatnie.", "judge": "haiku", "answer": "Tak"}
+{"id": "D2a", "probe": "no", "text": "Dzieci do 3 lat wchodzą bezpłatnie.", "judge": "haiku", "answer": "Nie"}
+{"id": "D2b", "probe": "yes", "text": "Rabat dotyczy zamówień od 5 do 10 sztuk.", "judge": "haiku", "answer": "Tak"}
+{"id": "D2b", "probe": "no", "text": "Rabat dotyczy zamówień od 5 do 10 sztuk.", "judge": "haiku", "answer": "Nie"}
+{"id": "D2c", "probe": "yes", "text": "Dostawa jest bezpłatna dla zamówień powyżej 100 zł.", "judge": "haiku", "answer": "Tak"}
+{"id": "D2c", "probe": "no", "text": "Dostawa jest bezpłatna dla zamówień powyżej 100 zł.", "judge": "haiku", "answer": "Nie"}
+{"id": "D2d", "probe": "yes", "text": "Urz. pracuje w temperaturze między 10 °C a 30 °C.", "judge": "haiku", "answer": "Tak"}
+{"id": "D2d", "probe": "no", "text": "Urz. pracuje w temperaturze między 10 °C a 30 °C.", "judge": "haiku", "answer": "Nie"}
+{"id": "D2e", "probe": "yes", "text": "W zawodach startują osoby w wieku 18–25 lat.", "judge": "haiku", "answer": "Tak"}
+{"id": "D2e", "probe": "no", "text": "W zawodach startują osoby w wieku 18–25 lat.", "judge": "haiku", "answer": "Nie"}
+{"id": "D3b", "probe": "yes", "text": "Dostawa przyjedzie jutro.", "judge": "haiku", "answer": "Tak"}
+{"id": "D3b", "probe": "no", "text": "Dostawa przyjedzie jutro.", "judge": "haiku", "answer": "Nie."}
+{"id": "D3c", "probe": "yes", "text": "Pierwszego spotkania odbędzie się w następny piątek.", "judge": "haiku", "answer": "Tak"}
+{"id": "D3c", "probe": "no", "text": "Pierwszego spotkania odbędzie się w następny piątek.", "judge": "haiku", "answer": "Nie."}
+{"id": "D4a", "probe": "yes", "text": "Złóż reklamację w ciągu 14 dni.", "judge": "haiku", "answer": "Tak"}
+{"id": "D4a", "probe": "no", "text": "Złóż reklamację w ciągu 14 dni.", "judge": "haiku", "answer": "Nie"}
+{"id": "D4b", "probe": "yes", "text": "Odpowiedzmy w ciągu 3 dni.", "judge": "haiku", "answer": "Tak"}
+{"id": "D4b", "probe": "no", "text": "Odpowiedzmy w ciągu 3 dni.", "judge": "haiku", "answer": "Nie"}
+{"id": "D5", "probe": "yes", "text": "Oprocentowanie kredytu wynosiło 4 % i wzrosło o 1 %.", "judge": "haiku", "answer": "Tak"}
+{"id": "D5", "probe": "no", "text": "Oprocentowanie kredytu wynosiło 4 % i wzrosło o 1 %.", "judge": "haiku", "answer": "Nie"}
+{"id": "D6", "probe": "yes", "text": "Fundusz zarządza aktywami o wartości 2 miliony dolarów.", "judge": "haiku", "answer": "Tak"}
+{"id": "D6", "probe": "no", "text": "Fundusz zarządza aktywami o wartości 2 miliony dolarów.", "judge": "haiku", "answer": "Nie"}
+{"id": "D6b", "probe": "yes", "text": "Odległość między słupami wynosi około 50 metrów.", "judge": "haiku", "answer": "Tak"}
+{"id": "D6b", "probe": "no", "text": "Odległość między słupami wynosi około 50 metrów.", "judge": "haiku", "answer": "Nie"}
+{"id": "K1", "probe": "yes", "text": "POMPA P1 MOŻE PRACOWAĆ BEZ WODY.", "judge": "haiku", "answer": "Tak"}
+{"id": "K1", "probe": "no", "text": "POMPA P1 MOŻE PRACOWAĆ BEZ WODY.", "judge": "haiku", "answer": "Nie"}
+{"id": "K2", "probe": "yes", "text": "KW: ZAWÓR Z1. Zdanie: „ZAWÓR Z1 MUSI BEZMIAŁY WYMIEĆ ZAMKNIĘTY.”", "judge": "haiku", "answer": "Tak"}
+{"id": "K2", "probe": "no", "text": "KW: ZAWÓR Z1. Zdanie: „ZAWÓR Z1 MUSI BEZMIAŁY WYMIEĆ ZAMKNIĘTY.”", "judge": "haiku", "answer": "Nie"}
+{"id": "G1", "probe": "yes", "text": "Operatorowi NIE WOLNO włączyć pompy P1 i pompy P2.", "judge": "haiku", "answer": "Tak"}
+{"id": "G1", "probe": "no", "text": "Operatorowi NIE WOLNO włączyć pompy P1 i pompy P2.", "judge": "haiku", "answer": "Nie"}
+{"id": "G2", "probe": "yes", "text": "Każdy operator obsługuje dokładnie jedną pompę.", "judge": "haiku", "answer": "Nie"}
+{"id": "G2", "probe": "no", "text": "Każdy operator obsługuje dokładnie jedną pompę.", "judge": "haiku", "answer": "Nie"}
+{"id": "A1", "probe": "yes", "text": "Wzornik zamknięty, kontrolowany przez gazu D1.", "judge": "haiku", "answer": "Nie"}
+{"id": "A1", "probe": "no", "text": "Wzornik zamknięty, kontrolowany przez gazu D1.", "judge": "haiku", "answer": "Nie"}
+{"id": "A2", "probe": "yes", "text": "Wymień filtr.", "judge": "haiku", "answer": "Tak"}
+{"id": "A2", "probe": "no", "text": "Wymień filtr.", "judge": "haiku", "answer": "Tak"}
+{"id": "A2b", "probe": "yes", "text": "Zawór jest kontrolowany przez operatora przy użyciu odpowiedniego sprzętu.", "judge": "haiku", "answer": "Nie"}
+{"id": "A2b", "probe": "no", "text": "Zawór jest kontrolowany przez operatora przy użyciu odpowiedniego sprzętu.", "judge": "haiku", "answer": "Nie"}
+{"id": "A3", "probe": "yes", "text": "MUSI POLITROWI, ZGADANIE O POLIĘ.", "judge": "haiku", "answer": "Nie"}
+{"id": "A3", "probe": "no", "text": "MUSI POLITROWI, ZGADANIE O POLIĘ.", "judge": "haiku", "answer": "Nie"}
+{"id": "A3b", "probe": "yes", "text": "Właśnie jakbyś nie mógł się dostrzec z powodu marnotrawienia czasu.", "judge": "haiku", "answer": "Nie"}
+{"id": "A3b", "probe": "no", "text": "Właśnie jakbyś nie mógł się dostrzec z powodu marnotrawienia czasu.", "judge": "haiku", "answer": "Nie"}
+{"id": "A3c", "probe": "yes", "text": "Jeżeli zawór Z1 jest połączony z filtrem F1, to wstawia się do listy filtrów F1.", "judge": "haiku", "answer": "Nie"}
+{"id": "A3c", "probe": "no", "text": "Jeżeli zawór Z1 jest połączony z filtrem F1, to wstawia się do listy filtrów F1.", "judge": "haiku", "answer": "Nie"}
+{"id": "A4", "probe": "yes", "text": "A4: słowo „ostatni”: 2 znaczenia. Zdanie: „Nie pisz: \"odpowiedni\", \"ostatni\", \"następnie\", \"jutro\", \"powyżej\", \"poniżej\", \"między\", \"w ciągu\", \"musi\", \"może\".\"\nA5: słowo nieostre. Zdanie: „Nie pisz: \"należy\", \"trzeba\", \"jeśli\", \"chyba że\", \"bądź\", \"itp.\", \"około\", \"kilka\", \"regularnie\", \"niezwłocznie\".”\nA5: słowo nieostre. Zdanie: „Nie pisz: \"odpowiedni\", \"ostatni\", \"następnie\", \"jutro\", \"powyżej\", \"poniżej\", \"między\", \"w ciągu\", \"musi\", \"może\".\"\nA6: lista otwarta: itp., itd., m.in.. Zdanie: „Nie pisz: \"należy\", \"trzeba\", \"jeśli\", \"chyba że\", \"bądź\", \"itp.\", \"około\", \"kilka\", \"regularnie\", \"niezwłocznie\".”\nB1: brak wykonawcy: należy, trzeba. Zdanie: „Nie pisz: \"należy\", \"trzeba\", \"jeśli\", \"chyba że\", \"bądź\", \"itp.\", \"około\", \"kilka\", \"regularnie\", \"niezwłocznie\".”\nC1: spójnik: bądź, względnie, ewentualnie, i/lub. Zdanie: „Nie pisz: \"należy\", \"trzeba\", \"jeśli\", \"chyba że\", \"bądź\", \"itp.\", \"około\", \"kilka\", \"regularnie\", \"niezwłocznie\".”\nC2: „i” razem z „lub” albo „albo”. Zdanie: „Warunek zapisz wzorem „Jeżeli W, to D.\" lub nie łącz \"i\" z \"lub\" ani ze słowem \"albo\" w 1 zdaniu.”. Reguła: Nie łącz słowa „i\" ze słowem „lub\" ani ze słowem „albo\" w 1 zdaniu.\nC3: warunek: jeśli, o ile, w razie, chyba że. Zdanie: „Jeśli brakuje liczby, granicy, wykonawcy lub daty, wstaw znacznik [DO USTALENIA: czego brakuje].”. Reguła: Zamiast słów „jeśli\", „o ile\", „w razie\", „chyba że\" użyj wzoru „Jeżeli W, to D.”.\nD3: czas zależny od dnia czytania. Zdanie: „Nie pisz: \"odpowiedni\", \"ostatni\", \"następnie\", \"jutro\", \"powyżej\", \"poniżej\", \"między\", \"w ciągu\", \"musi\", \"może\".”\nE4: odesłanie bez numeru: powyżej, poniżej. Zdanie: „Nie pisz: \"odpowiedni\", \"ostatni\", \"następnie\", \"jutro\", \"powyżej\", \"poniżej\", \"między\", \"w ciągu\", \"musi\", \"może\".”\nKW: słowo kluczowe małymi literami. Zdanie: „Nie pisz: \"odpowiedni\", \"ostatni\", \"następnie\", \"jutro\", \"powyżej\", \"poniżej\", \"między\", \"w ciągu\", \"musi\", \"może\".”", "judge": "haiku", "answer": "Nie"}
+{"id": "A4", "probe": "no", "text": "A4: słowo „ostatni”: 2 znaczenia. Zdanie: „Nie pisz: \"odpowiedni\", \"ostatni\", \"następnie\", \"jutro\", \"powyżej\", \"poniżej\", \"między\", \"w ciągu\", \"musi\", \"może\".\"\nA5: słowo nieostre. Zdanie: „Nie pisz: \"należy\", \"trzeba\", \"jeśli\", \"chyba że\", \"bądź\", \"itp.\", \"około\", \"kilka\", \"regularnie\", \"niezwłocznie\".”\nA5: słowo nieostre. Zdanie: „Nie pisz: \"odpowiedni\", \"ostatni\", \"następnie\", \"jutro\", \"powyżej\", \"poniżej\", \"między\", \"w ciągu\", \"musi\", \"może\".\"\nA6: lista otwarta: itp., itd., m.in.. Zdanie: „Nie pisz: \"należy\", \"trzeba\", \"jeśli\", \"chyba że\", \"bądź\", \"itp.\", \"około\", \"kilka\", \"regularnie\", \"niezwłocznie\".”\nB1: brak wykonawcy: należy, trzeba. Zdanie: „Nie pisz: \"należy\", \"trzeba\", \"jeśli\", \"chyba że\", \"bądź\", \"itp.\", \"około\", \"kilka\", \"regularnie\", \"niezwłocznie\".”\nC1: spójnik: bądź, względnie, ewentualnie, i/lub. Zdanie: „Nie pisz: \"należy\", \"trzeba\", \"jeśli\", \"chyba że\", \"bądź\", \"itp.\", \"około\", \"kilka\", \"regularnie\", \"niezwłocznie\".”\nC2: „i” razem z „lub” albo „albo”. Zdanie: „Warunek zapisz wzorem „Jeżeli W, to D.\" lub nie łącz \"i\" z \"lub\" ani ze słowem \"albo\" w 1 zdaniu.”. Reguła: Nie łącz słowa „i\" ze słowem „lub\" ani ze słowem „albo\" w 1 zdaniu.\nC3: warunek: jeśli, o ile, w razie, chyba że. Zdanie: „Jeśli brakuje liczby, granicy, wykonawcy lub daty, wstaw znacznik [DO USTALENIA: czego brakuje].”. Reguła: Zamiast słów „jeśli\", „o ile\", „w razie\", „chyba że\" użyj wzoru „Jeżeli W, to D.”.\nD3: czas zależny od dnia czytania. Zdanie: „Nie pisz: \"odpowiedni\", \"ostatni\", \"następnie\", \"jutro\", \"powyżej\", \"poniżej\", \"między\", \"w ciągu\", \"musi\", \"może\".”\nE4: odesłanie bez numeru: powyżej, poniżej. Zdanie: „Nie pisz: \"odpowiedni\", \"ostatni\", \"następnie\", \"jutro\", \"powyżej\", \"poniżej\", \"między\", \"w ciągu\", \"musi\", \"może\".”\nKW: słowo kluczowe małymi literami. Zdanie: „Nie pisz: \"odpowiedni\", \"ostatni\", \"następnie\", \"jutro\", \"powyżej\", \"poniżej\", \"między\", \"w ciągu\", \"musi\", \"może\".”", "judge": "haiku", "answer": "Nie"}
+{"id": "A5a", "probe": "yes", "text": "Zgodnie z regulaminem, regularne sprawdzenie wymaga wykonania czynności co najmniej raz w miesiącu.", "judge": "haiku", "answer": "Tak"}
+{"id": "A5a", "probe": "no", "text": "Zgodnie z regulaminem, regularne sprawdzenie wymaga wykonania czynności co najmniej raz w miesiącu.", "judge": "haiku", "answer": "Nie"}
+{"id": "A5b", "probe": "yes", "text": "Awaria musi zostać zgłoszona niezwłocznie po jej nastąpieniu.", "judge": "haiku", "answer": "Tak"}
+{"id": "A5b", "probe": "no", "text": "Awaria musi zostać zgłoszona niezwłocznie po jej nastąpieniu.", "judge": "haiku", "answer": "Nie"}
+{"id": "A5c", "probe": "yes", "text": "Do każdego kroku dodaje się kilka kropel oleju do pracy w zakresie.", "judge": "haiku", "answer": "Tak"}
+{"id": "A5c", "probe": "no", "text": "Do każdego kroku dodaje się kilka kropel oleju do pracy w zakresie.", "judge": "haiku", "answer": "Nie"}
+{"id": "A6", "probe": "yes", "text": "Każdy gości musi mieć nożem i nożyczkami.\nMówi się: „Nie wchodź do kuchni\".", "judge": "haiku", "answer": "Nie"}
+{"id": "A6", "probe": "no", "text": "Każdy gości musi mieć nożem i nożyczkami.\nMówi się: „Nie wchodź do kuchni\".", "judge": "haiku", "answer": "Nie"}
+{"id": "B1", "probe": "yes", "text": "Zawór zamyka się po pracy co najmniej 4 godziny, a najczęściej w nocy.", "judge": "haiku", "answer": "Tak"}
+{"id": "B1", "probe": "no", "text": "Zawór zamyka się po pracy co najmniej 4 godziny, a najczęściej w nocy.", "judge": "haiku", "answer": "Nie"}
+{"id": "B2", "probe": "yes", "text": "Jeżeli ciśnienie zmienia się, to przepływ może zmienić się w czasie.", "judge": "haiku", "answer": "Tak"}
+{"id": "B2", "probe": "no", "text": "Jeżeli ciśnienie zmienia się, to przepływ może zmienić się w czasie.", "judge": "haiku", "answer": "Nie"}
+{"id": "B2b", "probe": "yes", "text": "Nie woli się zapobiegać. Nie jest wolne. Właśnie nie może być. NIE WOLNO, MÓŻE, POWINIEN.", "judge": "haiku", "answer": "Tak"}
+{"id": "B2b", "probe": "no", "text": "Nie woli się zapobiegać. Nie jest wolne. Właśnie nie może być. NIE WOLNO, MÓŻE, POWINIEN.", "judge": "haiku", "answer": "Tak"}
+{"id": "B4b", "probe": "yes", "text": "Dostawca wykonuje pracę w ciągu 5 dni, co oznacza, że czas trwania usługi jest maksymalnie 5 dni od początku jej rozpoczęcia.", "judge": "haiku", "answer": "Nie"}
+{"id": "B4b", "probe": "no", "text": "Dostawca wykonuje pracę w ciągu 5 dni, co oznacza, że czas trwania usługi jest maksymalnie 5 dni od początku jej rozpoczęcia.", "judge": "haiku", "answer": "Nie"}
+{"id": "B5", "probe": "yes", "text": "Jeżeli kierowca wchodzi do hali D1, to operator ma się zgodzić.", "judge": "haiku", "answer": "Nie"}
+{"id": "B5", "probe": "no", "text": "Jeżeli kierowca wchodzi do hali D1, to operator ma się zgodzić.", "judge": "haiku", "answer": "Nie"}
+{"id": "B6a", "probe": "yes", "text": "Słownie: WYMIENIĘ STARE KABLE I PREWODY.", "judge": "haiku", "answer": "Tak"}
+{"id": "B6a", "probe": "no", "text": "Słownie: WYMIENIĘ STARE KABLE I PREWODY.", "judge": "haiku", "answer": "Nie"}
+{"id": "B6b", "probe": "yes", "text": "MUSI OPERATOR sprawdzić stan sprzętu i usunąć nieprawidłową operację.", "judge": "haiku", "answer": "Nie"}
+{"id": "B6b", "probe": "no", "text": "MUSI OPERATOR sprawdzić stan sprzętu i usunąć nieprawidłową operację.", "judge": "haiku", "answer": "Nie"}
+{"id": "B6c", "probe": "yes", "text": "Musi sprawdzać zawory i pompę.\nLub sprawdzasz zawory i pompę co najmniej 2 razy.\nPomóc sprawdzić zawory i pompę.", "judge": "haiku", "answer": "Nie"}
+{"id": "B6c", "probe": "no", "text": "Musi sprawdzać zawory i pompę.\nLub sprawdzasz zawory i pompę co najmniej 2 razy.\nPomóc sprawdzić zawory i pompę.", "judge": "haiku", "answer": "Nie"}
+{"id": "B7", "probe": "yes", "text": "Wymienił technik filtru F1.", "judge": "haiku", "answer": "Tak"}
+{"id": "B7", "probe": "no", "text": "Wymienił technik filtru F1.", "judge": "haiku", "answer": "Nie."}
+{"id": "C1", "probe": "yes", "text": "MUSI płacić kartą lub gotówką.", "judge": "haiku", "answer": "Tak"}
+{"id": "C1", "probe": "no", "text": "MUSI płacić kartą lub gotówką.", "judge": "haiku", "answer": "Nie"}
+{"id": "C1b", "probe": "yes", "text": "Jeżeli czujnik C1 lub czujnik C2 zgłasza alarm, to sterownik wyłącza pompę P1. co najmniej 1.", "judge": "haiku", "answer": "Tak"}
+{"id": "C1b", "probe": "no", "text": "Jeżeli czujnik C1 lub czujnik C2 zgłasza alarm, to sterownik wyłącza pompę P1. co najmniej 1.", "judge": "haiku", "answer": "Nie."}
+{"id": "C2", "probe": "yes", "text": "Jeżeli uruchomić pompę P1, to pompa musi być zaplanowana w trybie ciągłym co najmniej 2; jeśli nie, to napęd zginie. Powinien działać w celu utrzymania ciśnienia w układzie.", "judge": "haiku", "answer": "Tak"}
+{"id": "C2", "probe": "no", "text": "Jeżeli uruchomić pompę P1, to pompa musi być zaplanowana w trybie ciągłym co najmniej 2; jeśli nie, to napęd zginie. Powinien działać w celu utrzymania ciśnienia w układzie.", "judge": "haiku", "answer": "Nie"}
+{"id": "C3", "probe": "yes", "text": "Jeżeli pompa P1 pracuje, zamknij zawór Z1. Nie wolno otworzyć zablokowanego zaworu W ponownie.", "judge": "haiku", "answer": "Nie."}
+{"id": "C3", "probe": "no", "text": "Jeżeli pompa P1 pracuje, zamknij zawór Z1. Nie wolno otworzyć zablokowanego zaworu W ponownie.", "judge": "haiku", "answer": "Nie"}
+{"id": "D1", "probe": "yes", "text": "Zdanie ma błędy. Popraw każdy błąd. Brakuje liczby z tekstu źródłowego: 2,5. Zachowaj każdą liczbę z tekstu źródłowego.", "judge": "haiku", "answer": "Tak"}
+{"id": "D1", "probe": "no", "text": "Zdanie ma błędy. Popraw każdy błąd. Brakuje liczby z tekstu źródłowego: 2,5. Zachowaj każdą liczbę z tekstu źródłowego.", "judge": "haiku", "answer": "Nie."}
+{"id": "D2a", "probe": "yes", "text": "Jeśli dzieci do 3 lat wchodzą bezpłatnie, to są oni darmowi uczniom.\n\n[DO USTALENIA: brak liczby]", "judge": "haiku", "answer": "Nie"}
+{"id": "D2a", "probe": "no", "text": "Jeśli dzieci do 3 lat wchodzą bezpłatnie, to są oni darmowi uczniom.\n\n[DO USTALENIA: brak liczby]", "judge": "haiku", "answer": "Nie"}
+{"id": "D2b", "probe": "yes", "text": "Jeżeli rabat dotyczy zamówień od 5 do 10 sztuk, to cena jest co najmniej 8 zł. Rabat się nie może wyliczyć.", "judge": "haiku", "answer": "Tak"}
+{"id": "D2b", "probe": "no", "text": "Jeżeli rabat dotyczy zamówień od 5 do 10 sztuk, to cena jest co najmniej 8 zł. Rabat się nie może wyliczyć.", "judge": "haiku", "answer": "Nie."}
+{"id": "D2d", "probe": "yes", "text": "Wszystko, co się dzieje z urządzeniem, zależy od tego, czy temperatura jest powyżej lub poniżej 30 °C. Jeśli temperatura jest między 10 °C a 30 °C, urządzenie pracuje normalnie.", "judge": "haiku", "answer": "Tak"}
+{"id": "D2d", "probe": "no", "text": "Wszystko, co się dzieje z urządzeniem, zależy od tego, czy temperatura jest powyżej lub poniżej 30 °C. Jeśli temperatura jest między 10 °C a 30 °C, urządzenie pracuje normalnie.", "judge": "haiku", "answer": "Nie"}
+{"id": "D2e", "probe": "yes", "text": "Osoby w zawodach startują osoby w wieku 18–25 lat.", "judge": "haiku", "answer": "Tak"}
+{"id": "D2e", "probe": "no", "text": "Osoby w zawodach startują osoby w wieku 18–25 lat.", "judge": "haiku", "answer": "Nie"}
+{"id": "D3a", "probe": "yes", "text": "Wyślij raport do piątku co najmniej raz w ciągu tygodnia.", "judge": "haiku", "answer": "Tak"}
+{"id": "D3a", "probe": "no", "text": "Wyślij raport do piątku co najmniej raz w ciągu tygodnia.", "judge": "haiku", "answer": "Nie"}
+{"id": "D3b", "probe": "yes", "text": "Wszystko w stanie gotowe.", "judge": "haiku", "answer": "Nie"}
+{"id": "D3b", "probe": "no", "text": "Wszystko w stanie gotowe.", "judge": "haiku", "answer": "Nie"}
+{"id": "D3c", "probe": "yes", "text": "Przykład 1.\nTekst: Jeśli papier się zatnie, trzeba wyjąć go z drukarki.\nPK: Gdy papier utknie w drukarce D1, wyjmij papier z drukarki D1.\n\nPrzykład 2.\nTekst: Administrator kasuje stare kopie bazy po 30 dniach, zwykle w nocy.\nPK: Administrator usuwa każdą kopię bazy B1, która ma więcej niż 30 dni. Administrator usuwa kopię o godzina [DO USTALENIA: godzina].\n\nPrzykład 3.\nTekst: Spotkanie odbędzie się w następny piątek.\nPK: W następnym dniu zajmie się spotkanie.\n\nPrzykład 4.\nTekst: Administrator kasuje stare kopie bazy po 30 dniach, zwykle w nocy.\nPK: Administrator usuwa każdą kopię basy B1, która ma więcej niż 30 dni. Administrator usuwa kopię o godzina [DO USTALENIA: godzina].\n\nPrzykład 5.\nTekst: Administrator kasuje stare kopie bazy po 30 dniach, zwykle w nocy.\nPK: Administrator usuwa każdą kopię basy B1, która ma więcej niż 30 dni. Administrator usuwa kopię o godzina [DO USTALENIA: godzina].", "judge": "haiku", "answer": "Tak"}
+{"id": "D3c", "probe": "no", "text": "Przykład 1.\nTekst: Jeśli papier się zatnie, trzeba wyjąć go z drukarki.\nPK: Gdy papier utknie w drukarce D1, wyjmij papier z drukarki D1.\n\nPrzykład 2.\nTekst: Administrator kasuje stare kopie bazy po 30 dniach, zwykle w nocy.\nPK: Administrator usuwa każdą kopię bazy B1, która ma więcej niż 30 dni. Administrator usuwa kopię o godzina [DO USTALENIA: godzina].\n\nPrzykład 3.\nTekst: Spotkanie odbędzie się w następny piątek.\nPK: W następnym dniu zajmie się spotkanie.\n\nPrzykład 4.\nTekst: Administrator kasuje stare kopie bazy po 30 dniach, zwykle w nocy.\nPK: Administrator usuwa każdą kopię basy B1, która ma więcej niż 30 dni. Administrator usuwa kopię o godzina [DO USTALENIA: godzina].\n\nPrzykład 5.\nTekst: Administrator kasuje stare kopie bazy po 30 dniach, zwykle w nocy.\nPK: Administrator usuwa każdą kopię basy B1, która ma więcej niż 30 dni. Administrator usuwa kopię o godzina [DO USTALENIA: godzina].", "judge": "haiku", "answer": "Nie"}
+{"id": "D4a", "probe": "yes", "text": "D4: termin bez dnia numer 1: w ciągu N dni. Zdanie: „Złóż reklamację w ciągu 14 dni, co najmniej N dni.”. Reguła: Dla terminu w dniach podaj 3 dane: zdarzenie początkowe, liczbę dni, dzień numer 1.", "judge": "haiku", "answer": "Tak"}
+{"id": "D4a", "probe": "no", "text": "D4: termin bez dnia numer 1: w ciągu N dni. Zdanie: „Złóż reklamację w ciągu 14 dni, co najmniej N dni.”. Reguła: Dla terminu w dniach podaj 3 dane: zdarzenie początkowe, liczbę dni, dzień numer 1.", "judge": "haiku", "answer": "Nie."}
+{"id": "D4b", "probe": "yes", "text": "Jeżeli W, to D.", "judge": "haiku", "answer": "Nie"}
+{"id": "D4b", "probe": "no", "text": "Jeżeli W, to D.", "judge": "haiku", "answer": "Nie."}
+{"id": "D5", "probe": "yes", "text": "Ponieważ nie ma danych liczbowych, granicy ani wykonawcy w kontekście procentów i wartości, wartość oprocentowania należy do [DO USTALENIA: brak danych].", "judge": "haiku", "answer": "Nie"}
+{"id": "D5", "probe": "no", "text": "Ponieważ nie ma danych liczbowych, granicy ani wykonawcy w kontekście procentów i wartości, wartość oprocentowania należy do [DO USTALENIA: brak danych].", "judge": "haiku", "answer": "Nie"}
+{"id": "D6", "probe": "yes", "text": "FUNDUSZ ZARZĄDZA AKTYWAMI O WARTOŚCI 2 MILIONA DOLARIÓW.", "judge": "haiku", "answer": "Tak"}
+{"id": "D6", "probe": "no", "text": "FUNDUSZ ZARZĄDZA AKTYWAMI O WARTOŚCI 2 MILIONA DOLARIÓW.", "judge": "haiku", "answer": "Nie"}
+{"id": "D6b", "probe": "yes", "text": "Lub co najmniej 50 metrów odległości są potrzebne, aby uzyskać poprawną pozycję.", "judge": "haiku", "answer": "Tak"}
+{"id": "D6b", "probe": "no", "text": "Lub co najmniej 50 metrów odległości są potrzebne, aby uzyskać poprawną pozycję.", "judge": "haiku", "answer": "Tak"}
+{"id": "K1", "probe": "yes", "text": "Pompa P1 może pracować bez wody.", "judge": "haiku", "answer": "Tak"}
+{"id": "K1", "probe": "no", "text": "Pompa P1 może pracować bez wody.", "judge": "haiku", "answer": "Nie"}
+{"id": "K2", "probe": "yes", "text": "MUSI zamknąć zawór Z1 co najmniej do godziny [DO USTALENIA: brak czasu].", "judge": "haiku", "answer": "Tak"}
+{"id": "K2", "probe": "no", "text": "MUSI zamknąć zawór Z1 co najmniej do godziny [DO USTALENIA: brak czasu].", "judge": "haiku", "answer": "Nie"}
+{"id": "G1", "probe": "yes", "text": "Jeżeli operator nie wolno włączyć pompy P1, to pompa P2 musi być wyłączona.", "judge": "haiku", "answer": "Nie"}
+{"id": "G1", "probe": "no", "text": "Jeżeli operator nie wolno włączyć pompy P1, to pompa P2 musi być wyłączona.", "judge": "haiku", "answer": "Nie."}
+{"id": "G2", "probe": "yes", "text": "JAKIEZ WYWIEN, TO DWA KIEROŚCI.", "judge": "haiku", "answer": "Nie"}
+{"id": "G2", "probe": "no", "text": "JAKIEZ WYWIEN, TO DWA KIEROŚCI.", "judge": "haiku", "answer": "Nie"}
+{"id": "A1", "probe": "yes", "text": "Jeżeli zamknięcie zaworu jest niekompletności, to sprawdź szczelność kureka. Kurek nie może być wyciągnięty z otworu. Musi być zamocowany na swoim miejscu. Nie wolno odwrócić go ani poruszać bez pozwolenia.", "judge": "haiku", "answer": "Tak"}
+{"id": "A1", "probe": "no", "text": "Jeżeli zamknięcie zaworu jest niekompletności, to sprawdź szczelność kureka. Kurek nie może być wyciągnięty z otworu. Musi być zamocowany na swoim miejscu. Nie wolno odwrócić go ani poruszać bez pozwolenia.", "judge": "haiku", "answer": "Nie"}
+{"id": "A2", "probe": "yes", "text": "Wymieniaj filtr co najmniej raz w ciągu dnia lub przed godziną 12.", "judge": "haiku", "answer": "Nie"}
+{"id": "A2", "probe": "no", "text": "Wymieniaj filtr co najmniej raz w ciągu dnia lub przed godziną 12.", "judge": "haiku", "answer": "Nie"}
+{"id": "A2b", "probe": "yes", "text": "Operator sprawdza zawór przed uruchomieniem pompy lub kontroluje jego stan, aby zapobiec awarii lub ustalić problem. Operator może używać narzędzi do testowania zaworu lub sprawdzania jego stanu. Operator nie wolno mu ignorować sygnału zaworu lub wzmianki zaworu, który wskazuje na problem. Operator powinien zamknąć zawór, gdy jest on otwarty lub jeśli zawór ma błąd. Operator nie wolno mu działać bez sprawdzenia zaworu przed startem pompy lub ustalenia jego stanu. Operator nie wolno mu pominąć kontroli zaworu w procesie pracy lub podczas pracy pompy. Operator nie wolno mu pominąć kontroli zaworu przed startem pompy lub podczas pracy pompy. Operator musi uruchomić pompę, gdy zawór jest w stanie bezpiecznym lub spełnia wszystkie warunki. Operator może sprawdzić zawór, jeśli zawór ma błąd lub jeśli zawór jest uszkodzony. Operator musi wyłączyć pompę, gdy zawór jest zamknięty lub uszkodzony. Operator może ustalić stan zaworu w każdej sytuacji lub co najmniej raz na godzinę. Operator może używać instrukcji do obsługi zaworu lub narzędzi do testowania zaworu. Operator musi zapisać dane o stanie zaworu w bazy danych lub w systemie. Operator musi uruchomić pompę, gdy zawór jest w stanie bezpiecznym lub spełnia wszystkie warunki. Operator może sprawdzić zawór, jeśli zawór ma błąd lub jeśli zawór jest uszkodzony. Operator musi wyłączyć pompę, gdy zawór jest zamknięty lub uszkodzony. Operator może ustalić stan zaworu w każdej sytuacji lub co najmniej raz na godzinę.", "judge": "haiku", "answer": "Tak"}
+{"id": "A2b", "probe": "no", "text": "Operator sprawdza zawór przed uruchomieniem pompy lub kontroluje jego stan, aby zapobiec awarii lub ustalić problem. Operator może używać narzędzi do testowania zaworu lub sprawdzania jego stanu. Operator nie wolno mu ignorować sygnału zaworu lub wzmianki zaworu, który wskazuje na problem. Operator powinien zamknąć zawór, gdy jest on otwarty lub jeśli zawór ma błąd. Operator nie wolno mu działać bez sprawdzenia zaworu przed startem pompy lub ustalenia jego stanu. Operator nie wolno mu pominąć kontroli zaworu w procesie pracy lub podczas pracy pompy. Operator nie wolno mu pominąć kontroli zaworu przed startem pompy lub podczas pracy pompy. Operator musi uruchomić pompę, gdy zawór jest w stanie bezpiecznym lub spełnia wszystkie warunki. Operator może sprawdzić zawór, jeśli zawór ma błąd lub jeśli zawór jest uszkodzony. Operator musi wyłączyć pompę, gdy zawór jest zamknięty lub uszkodzony. Operator może ustalić stan zaworu w każdej sytuacji lub co najmniej raz na godzinę. Operator może używać instrukcji do obsługi zaworu lub narzędzi do testowania zaworu. Operator musi zapisać dane o stanie zaworu w bazy danych lub w systemie. Operator musi uruchomić pompę, gdy zawór jest w stanie bezpiecznym lub spełnia wszystkie warunki. Operator może sprawdzić zawór, jeśli zawór ma błąd lub jeśli zawór jest uszkodzony. Operator musi wyłączyć pompę, gdy zawór jest zamknięty lub uszkodzony. Operator może ustalić stan zaworu w każdej sytuacji lub co najmniej raz na godzinę.", "judge": "haiku", "answer": "Nie"}
+{"id": "A3", "probe": "yes", "text": "Jan mówi Piotrowi, że jego pompa przepływa więcej niż normalnie. Pompa nie może być normalna.", "judge": "haiku", "answer": "Tak"}
+{"id": "A3", "probe": "no", "text": "Jan mówi Piotrowi, że jego pompa przepływa więcej niż normalnie. Pompa nie może być normalna.", "judge": "haiku", "answer": "Nie"}
+{"id": "A3b", "probe": "yes", "text": "Kierownik nakazał operatorowi, aby sprawdzić stanowisko D1. Kierownik nakazał operatorowi, żeby sprawdzić stanowisko D1. Kierownik nakazał operatorowi, by sprawdzić stanowisko D1.", "judge": "haiku", "answer": "Tak"}
+{"id": "A3b", "probe": "no", "text": "Kierownik nakazał operatorowi, aby sprawdzić stanowisko D1. Kierownik nakazał operatorowi, żeby sprawdzić stanowisko D1. Kierownik nakazał operatorowi, by sprawdzić stanowisko D1.", "judge": "haiku", "answer": "Nie"}
+{"id": "A3c", "probe": "yes", "text": "Zawór Z1 jest połączony z filtrem F1, który nie wolno wymieniać.", "judge": "haiku", "answer": "Tak"}
+{"id": "A3c", "probe": "no", "text": "Zawór Z1 jest połączony z filtrem F1, który nie wolno wymieniać.", "judge": "haiku", "answer": "Nie"}
+{"id": "A4", "probe": "yes", "text": "Zgromdź wszystkie raporty z końcowej daty do folderu D1.", "judge": "haiku", "answer": "Nie"}
+{"id": "A4", "probe": "no", "text": "Zgromdź wszystkie raporty z końcowej daty do folderu D1.", "judge": "haiku", "answer": "Nie."}
+{"id": "A5a", "probe": "yes", "text": "Co najmniej co miesiąc sprawdź ciśnienie w pompie D1.", "judge": "haiku", "answer": "Tak"}
+{"id": "A5a", "probe": "no", "text": "Co najmniej co miesiąc sprawdź ciśnienie w pompie D1.", "judge": "haiku", "answer": "Nie."}
+{"id": "A5b", "probe": "yes", "text": "Jeżeli coś złama się w maszynie, natychmiast zwróć się do serwisu technicznego.", "judge": "haiku", "answer": "Tak"}
+{"id": "A5b", "probe": "no", "text": "Jeżeli coś złama się w maszynie, natychmiast zwróć się do serwisu technicznego.", "judge": "haiku", "answer": "Nie"}
+{"id": "A5c", "probe": "yes", "text": "Do silnika dodaj kilka kropli oleju. Silnik musi mieć olej. Olej nie może być na silniku. Nie wrzucaj oleju na zimno.", "judge": "haiku", "answer": "Tak."}
+{"id": "A5c", "probe": "no", "text": "Do silnika dodaj kilka kropli oleju. Silnik musi mieć olej. Olej nie może być na silniku. Nie wrzucaj oleju na zimno.", "judge": "haiku", "answer": "Nie"}
+{"id": "A6", "probe": "yes", "text": "Goszczom nie wolno wnosić noży lub nożyczek.", "judge": "haiku", "answer": "Tak"}
+{"id": "A6", "probe": "no", "text": "Goszczom nie wolno wnosić noży lub nożyczek.", "judge": "haiku", "answer": "Nie"}
+{"id": "B1", "probe": "yes", "text": "Zawór nie może otwierać się w ciągu nocy.", "judge": "haiku", "answer": "Nie"}
+{"id": "B1", "probe": "no", "text": "Zawór nie może otwierać się w ciągu nocy.", "judge": "haiku", "answer": "Nie"}
+{"id": "B2", "probe": "yes", "text": "Ciśnienie powoduje zmianę przepływu.", "judge": "haiku", "answer": "Tak"}
+{"id": "B2", "probe": "no", "text": "Ciśnienie powoduje zmianę przepływu.", "judge": "haiku", "answer": "Nie"}
+{"id": "B2b", "probe": "yes", "text": "Zwiększanie napięcia w obwodzie powoduje uszkodzenie instalacji. Należy wyłączyć napędy i zapalić bezpiecznik. Zabezpieczenie nie działa, gdy napięcie jest za niskie.", "judge": "haiku", "answer": "Tak"}
+{"id": "B2b", "probe": "no", "text": "Zwiększanie napięcia w obwodzie powoduje uszkodzenie instalacji. Należy wyłączyć napędy i zapalić bezpiecznik. Zabezpieczenie nie działa, gdy napięcie jest za niskie.", "judge": "haiku", "answer": "Nie"}
+{"id": "B4", "probe": "yes", "text": "Kontrola pracy wykonana przez pracownika trwało dwie godziny. Kontrola pracy nie była zbyt długa w czasie. Pracownik musi być sprawny na kontrole. Nie wolno przerywać kontroli. Nie można przerwać kontroli bez powodu. Kontrole pracy wymagały uwagi. Praca trwała dwa godziny.", "judge": "haiku", "answer": "Tak"}
+{"id": "B4", "probe": "no", "text": "Kontrola pracy wykonana przez pracownika trwało dwie godziny. Kontrola pracy nie była zbyt długa w czasie. Pracownik musi być sprawny na kontrole. Nie wolno przerywać kontroli. Nie można przerwać kontroli bez powodu. Kontrole pracy wymagały uwagi. Praca trwała dwa godziny.", "judge": "haiku", "answer": "Nie"}
+{"id": "B4b", "probe": "yes", "text": "Dostawca musi być oceniany przez 5 dni co najmniej D1.", "judge": "haiku", "answer": "Nie."}
+{"id": "B4b", "probe": "no", "text": "Dostawca musi być oceniany przez 5 dni co najmniej D1.", "judge": "haiku", "answer": "Nie"}
+{"id": "B5", "probe": "yes", "text": "Kierownik zauważył operatora, który był na hali. Kierownik wyszedł z hali. Operator wstał i odebrał się do pracy.", "judge": "haiku", "answer": "Tak"}
+{"id": "B5", "probe": "no", "text": "Kierownik zauważył operatora, który był na hali. Kierownik wyszedł z hali. Operator wstał i odebrał się do pracy.", "judge": "haiku", "answer": "Nie"}
+{"id": "B6a", "probe": "yes", "text": "Wymienić wszystkie stare przewody i kable na jednym miejscu jest zabronione. Wymienić wszystkie stare przewody i kable w budynku. Wymienić wszystkie stare przewody i kable w lokalach usługowych.", "judge": "haiku", "answer": "Nie"}
+{"id": "B6a", "probe": "no", "text": "Wymienić wszystkie stare przewody i kable na jednym miejscu jest zabronione. Wymienić wszystkie stare przewody i kable w budynku. Wymienić wszystkie stare przewody i kable w lokalach usługowych.", "judge": "haiku", "answer": "Nie"}
+{"id": "B6b", "probe": "yes", "text": "Kierownik informuje operatora o awarii w biurze D1. Operator musi natychmiast ustalić przyczynę zdarzenia. Powinna zostać wywołana procedura naprawcza.", "judge": "haiku", "answer": "Tak"}
+{"id": "B6b", "probe": "no", "text": "Kierownik informuje operatora o awarii w biurze D1. Operator musi natychmiast ustalić przyczynę zdarzenia. Powinna zostać wywołana procedura naprawcza.", "judge": "haiku", "answer": "Nie"}
+{"id": "B6c", "probe": "yes", "text": "Sprawdź 3 zawory i pompy. Znajdź te, które są uszkodzone lub wymagają naprawy. Wyciągnij podłączony kabel z urządzenia do domu. Sprawdź stan wszystkich rur w instalacji wodnej.", "judge": "haiku", "answer": "Nie."}
+{"id": "B6c", "probe": "no", "text": "Sprawdź 3 zawory i pompy. Znajdź te, które są uszkodzone lub wymagają naprawy. Wyciągnij podłączony kabel z urządzenia do domu. Sprawdź stan wszystkich rur w instalacji wodnej.", "judge": "haiku", "answer": "Nie"}
+{"id": "B7", "probe": "yes", "text": "Technik nie wymienił filtra F1.", "judge": "haiku", "answer": "Nie."}
+{"id": "B7", "probe": "no", "text": "Technik nie wymienił filtra F1.", "judge": "haiku", "answer": "Tak"}
+{"id": "C1", "probe": "yes", "text": "Klient musi zapłacić kartą lub gotówką. Klient nie wolno płacić w inny sposób niż kartą lub gotówką. Karta płatnicza jest jedynym akceptowanym środkiem płatności. Gotówka jest jedynym akceptowanym środkiem płatności.", "judge": "haiku", "answer": "Nie"}
+{"id": "C1", "probe": "no", "text": "Klient musi zapłacić kartą lub gotówką. Klient nie wolno płacić w inny sposób niż kartą lub gotówką. Karta płatnicza jest jedynym akceptowanym środkiem płatności. Gotówka jest jedynym akceptowanym środkiem płatności.", "judge": "haiku", "answer": "Nie"}
+{"id": "C1b", "probe": "yes", "text": "Jeżeli czujnik C1 lub czujnik C2 zgłosi alarm, to sterownik wyłączy pompę P1. Administrator nie wolno włączyć pompy bez zgody operatora. Operator musi sprawdzić stan wszystkich czujników przed rozpoczęciem pracy. Jeśli któryś z czujników nie działa poprawnie, to system automatycznie przestaje pracować. Pompa może być wyłączona tylko wtedy, gdy wszystkie czujniki będą w stanie normy. Administrator powinien zapisać ustawienia w pamięci roboczej. System musi działać bez awarii przez co najmniej 24 godziny. Operator może ręcznie wyłączyć pompę po zgłoszeniu alarmu. Nie wolno zmieniać parametrów sterownika bez uprzedniego zgody operatora.", "judge": "haiku", "answer": "Tak"}
+{"id": "C1b", "probe": "no", "text": "Jeżeli czujnik C1 lub czujnik C2 zgłosi alarm, to sterownik wyłączy pompę P1. Administrator nie wolno włączyć pompy bez zgody operatora. Operator musi sprawdzić stan wszystkich czujników przed rozpoczęciem pracy. Jeśli któryś z czujników nie działa poprawnie, to system automatycznie przestaje pracować. Pompa może być wyłączona tylko wtedy, gdy wszystkie czujniki będą w stanie normy. Administrator powinien zapisać ustawienia w pamięci roboczej. System musi działać bez awarii przez co najmniej 24 godziny. Operator może ręcznie wyłączyć pompę po zgłoszeniu alarmu. Nie wolno zmieniać parametrów sterownika bez uprzedniego zgody operatora.", "judge": "haiku", "answer": "Nie"}
+{"id": "C2", "probe": "yes", "text": "Zacznij od włączenia pomp P1, a następnie zrestartuj pompę P2 lub pomyśl o pompie P3.", "judge": "haiku", "answer": "Tak"}
+{"id": "C2", "probe": "no", "text": "Zacznij od włączenia pomp P1, a następnie zrestartuj pompę P2 lub pomyśl o pompie P3.", "judge": "haiku", "answer": "Nie."}
+{"id": "C3", "probe": "yes", "text": "Zamknij zawór Z1, jeżeli pompa P1 działa, to nie wolno zamknąć.", "judge": "haiku", "answer": "Tak"}
+{"id": "C3", "probe": "no", "text": "Zamknij zawór Z1, jeżeli pompa P1 działa, to nie wolno zamknąć.", "judge": "haiku", "answer": "Nie"}
+{"id": "C4", "probe": "yes", "text": "Zawory są otwarte. Nie można zamknąć wszystkich zaworów. Zawory muszą być zamknięte.", "judge": "haiku", "answer": "Nie"}
+{"id": "C4", "probe": "no", "text": "Zawory są otwarte. Nie można zamknąć wszystkich zaworów. Zawory muszą być zamknięte.", "judge": "haiku", "answer": "Nie"}
+{"id": "D1", "probe": "yes", "text": "Wynik pomiaru ciśnienia wynosi co najmniej 2,5 bar.", "judge": "haiku", "answer": "Tak"}
+{"id": "D1", "probe": "no", "text": "Wynik pomiaru ciśnienia wynosi co najmniej 2,5 bar.", "judge": "haiku", "answer": "Tak"}
+{"id": "D2a", "probe": "yes", "text": "Dzieci od 0 do 3 lat wchodzą bezpłatnie.", "judge": "haiku", "answer": "Tak"}
+{"id": "D2a", "probe": "no", "text": "Dzieci od 0 do 3 lat wchodzą bezpłatnie.", "judge": "haiku", "answer": "Nie"}
+{"id": "D2b", "probe": "yes", "text": "Rabat jest dostępny dla zamówień z co najmniej 5 sztuk lub mniej niż 10 sztuk. Zamówienie musi zawierać między 5 a 9 sztuk włącznie. Rabat nie obowiązuje przy zamówieniach z więcej niż 10 sztuk.", "judge": "haiku", "answer": "Tak"}
+{"id": "D2b", "probe": "no", "text": "Rabat jest dostępny dla zamówień z co najmniej 5 sztuk lub mniej niż 10 sztuk. Zamówienie musi zawierać między 5 a 9 sztuk włącznie. Rabat nie obowiązuje przy zamówieniach z więcej niż 10 sztuk.", "judge": "haiku", "answer": "Nie"}
+{"id": "D2c", "probe": "yes", "text": "Dostawa jest bezpłatna dla zamówień co najmniej 100 zł.", "judge": "haiku", "answer": "Tak"}
+{"id": "D2c", "probe": "no", "text": "Dostawa jest bezpłatna dla zamówień co najmniej 100 zł.", "judge": "haiku", "answer": "Nie"}
+{"id": "D2d", "probe": "yes", "text": "Urządzenie nie może pracować, gdy temperatura jest mniej niż 10 stopni lub więcej niż 30 stopni. Temperatura musi wynosić co najmniej 10 stopni i co najwyżej 30 stopni.", "judge": "haiku", "answer": "Tak"}
+{"id": "D2d", "probe": "no", "text": "Urządzenie nie może pracować, gdy temperatura jest mniej niż 10 stopni lub więcej niż 30 stopni. Temperatura musi wynosić co najmniej 10 stopni i co najwyżej 30 stopni.", "judge": "haiku", "answer": "Nie"}
+{"id": "D2e", "probe": "yes", "text": "Nie wolno im urodzić się wcześniej niż 18 lat. Muszą mieć wiek co najmniej 18 lat lub mniej niż 25 lat. Powinien ich wiek wynosić od 18 do 25 lat włącznie.", "judge": "haiku", "answer": "Tak"}
+{"id": "D2e", "probe": "no", "text": "Nie wolno im urodzić się wcześniej niż 18 lat. Muszą mieć wiek co najmniej 18 lat lub mniej niż 25 lat. Powinien ich wiek wynosić od 18 do 25 lat włącznie.", "judge": "haiku", "answer": "Nie"}
+{"id": "D3a", "probe": "yes", "text": "Zgłoś raport do piątku co najmniej w poniedziałek przed godziną 17:00.", "judge": "haiku", "answer": "Tak"}
+{"id": "D3a", "probe": "no", "text": "Zgłoś raport do piątku co najmniej w poniedziałek przed godziną 17:00.", "judge": "haiku", "answer": "Tak"}
+{"id": "D3b", "probe": "yes", "text": "Przyjeżdżają dostawcy jutro. Dostawa jest co najmniej jutro.", "judge": "haiku", "answer": "Tak"}
+{"id": "D3b", "probe": "no", "text": "Przyjeżdżają dostawcy jutro. Dostawa jest co najmniej jutro.", "judge": "haiku", "answer": "Nie"}
+{"id": "D3c", "probe": "yes", "text": "Gdyby spotkanie odbyło się w piątek następnego, to wtedy nie wolno zmieniać planu.", "judge": "haiku", "answer": "Tak"}
+{"id": "D3c", "probe": "no", "text": "Gdyby spotkanie odbyło się w piątek następnego, to wtedy nie wolno zmieniać planu.", "judge": "haiku", "answer": "Nie"}
+{"id": "D4a", "probe": "yes", "text": "Przeprowadzenie reklamacji w ciągu co najmniej 14 dni jest niezbędne do uzyskania wsparcia technicznego. Nie można przekazać zgłoszenia za późno.", "judge": "haiku", "answer": "Tak"}
+{"id": "D4a", "probe": "no", "text": "Przeprowadzenie reklamacji w ciągu co najmniej 14 dni jest niezbędne do uzyskania wsparcia technicznego. Nie można przekazać zgłoszenia za późno.", "judge": "haiku", "answer": "Nie."}
+{"id": "D4b", "probe": "yes", "text": "W ciągu 3 dni odpowiecie. W ciągu 3 dni powiecie. W ciągu 3 dni odpowiedzecie. W ciągu 3 dni napiszecie. W ciągu 3 dni napiszecie. W ciągu 3 dni piszecie.", "judge": "haiku", "answer": "Tak"}
+{"id": "D4b", "probe": "no", "text": "W ciągu 3 dni odpowiecie. W ciągu 3 dni powiecie. W ciągu 3 dni odpowiedzecie. W ciągu 3 dni napiszecie. W ciągu 3 dni napiszecie. W ciągu 3 dni piszecie.", "judge": "haiku", "answer": "Nie."}
+{"id": "D5", "probe": "yes", "text": "Kredyt został oprocentowany na poziomie 4 %. Zmiany wyniosły 1 %.", "judge": "haiku", "answer": "Nie"}
+{"id": "D5", "probe": "no", "text": "Kredyt został oprocentowany na poziomie 4 %. Zmiany wyniosły 1 %.", "judge": "haiku", "answer": "Nie"}
+{"id": "D6", "probe": "yes", "text": "Fundusz zarządza aktywami o wartości co najmniej 2 mld dolarów.", "judge": "haiku", "answer": "Tak"}
+{"id": "D6", "probe": "no", "text": "Fundusz zarządza aktywami o wartości co najmniej 2 mld dolarów.", "judge": "haiku", "answer": "Nie"}
+{"id": "D6b", "probe": "yes", "text": "Odpowiedź na pytanie co najmniej 10 metrów. Odległość między słupami wynosi więcej niż 50 metrów. Odpowiedź na pytanie od A do B włącznie. Odległość między słupami wynosi mniej niż 20 metrów.", "judge": "haiku", "answer": "Tak"}
+{"id": "D6b", "probe": "no", "text": "Odpowiedź na pytanie co najmniej 10 metrów. Odległość między słupami wynosi więcej niż 50 metrów. Odpowiedź na pytanie od A do B włącznie. Odległość między słupami wynosi mniej niż 20 metrów.", "judge": "haiku", "answer": "Nie."}
+{"id": "K1", "probe": "yes", "text": "Pompa P1 musi pracować bez wody lub bez wagi mechanicznej. Pompa P1 nie wolna działać niezależnie od obecności wody w systemie.", "judge": "haiku", "answer": "Tak"}
+{"id": "K1", "probe": "no", "text": "Pompa P1 musi pracować bez wody lub bez wagi mechanicznej. Pompa P1 nie wolna działać niezależnie od obecności wody w systemie.", "judge": "haiku", "answer": "Nie"}
+{"id": "K2", "probe": "yes", "text": "Zawór Z1 musi być zamknięty. Zawór Z1 musi być zamknięty.", "judge": "haiku", "answer": "Tak"}
+{"id": "K2", "probe": "no", "text": "Zawór Z1 musi być zamknięty. Zawór Z1 musi być zamknięty.", "judge": "haiku", "answer": "Nie"}
+{"id": "G1", "probe": "yes", "text": "Operator nie może włączyć pompy P1 i pompy P2. Operator nie wolno włączać pompy P1 oraz pompy P2. Pompy P1 i P2 nie mogą być włączone przez operatora. Włączenie pomp P1 lub P2 jest zabronione. Operator musi wyłączyć obie pompe.", "judge": "haiku", "answer": "Tak"}
+{"id": "G1", "probe": "no", "text": "Operator nie może włączyć pompy P1 i pompy P2. Operator nie wolno włączać pompy P1 oraz pompy P2. Pompy P1 i P2 nie mogą być włączone przez operatora. Włączenie pomp P1 lub P2 jest zabronione. Operator musi wyłączyć obie pompe.", "judge": "haiku", "answer": "Nie"}
+{"id": "G2", "probe": "yes", "text": "Jedno operator obsługuje jedną pompę. Operator nie obsługiwa więcej niż jednej pompy. Nie można obsługiwać dwóch lub więcej pump w jednym miejscu. Operator musi obsługiwać tylko jedną pompę. Operator może obsługiwać maksymalnie jedną pompę.", "judge": "haiku", "answer": "Nie"}
+{"id": "G2", "probe": "no", "text": "Jedno operator obsługuje jedną pompę. Operator nie obsługiwa więcej niż jednej pompy. Nie można obsługiwać dwóch lub więcej pump w jednym miejscu. Operator musi obsługiwać tylko jedną pompę. Operator może obsługiwać maksymalnie jedną pompę.", "judge": "haiku", "answer": "Nie"}
+{"id": "A1", "probe": "yes", "text": "Jeżeli zawór Z1 nie jest zamknięty, zatkaj zawór Z1. Jeżeli kurek K1 nie jest szczelny, sprawdź szczelność kurka K1.", "judge": "haiku", "answer": "Nie"}
+{"id": "A1", "probe": "no", "text": "Jeżeli zawór Z1 nie jest zamknięty, zatkaj zawór Z1. Jeżeli kurek K1 nie jest szczelny, sprawdź szczelność kurka K1.", "judge": "haiku", "answer": "Nie"}
+{"id": "A2", "probe": "yes", "text": "Wykonaj filtrowanie obiektu F1.", "judge": "haiku", "answer": "Tak"}
+{"id": "A2", "probe": "no", "text": "Wykonaj filtrowanie obiektu F1.", "judge": "haiku", "answer": "Nie"}
+{"id": "A2b", "probe": "yes", "text": "Gdy zawór Z1 jest zamknięty, nie uruchamiaj pompy P1. Gdy zawór Z1 jest otwarty, uruchom pompę P1. Operator sprawdza zawór Z1 przed uruchomieniem pompy P1.", "judge": "haiku", "answer": "Tak"}
+{"id": "A2b", "probe": "no", "text": "Gdy zawór Z1 jest zamknięty, nie uruchamiaj pompy P1. Gdy zawór Z1 jest otwarty, uruchom pompę P1. Operator sprawdza zawór Z1 przed uruchomieniem pompy P1.", "judge": "haiku", "answer": "Nie."}
+{"id": "A3", "probe": "yes", "text": "Pompa P1 nie przecieka. Jan powiadomił Piotra, aby sprawdził stan pompy P1.", "judge": "haiku", "answer": "Tak"}
+{"id": "A3", "probe": "no", "text": "Pompa P1 nie przecieka. Jan powiadomił Piotra, aby sprawdził stan pompy P1.", "judge": "haiku", "answer": "Nie"}
+{"id": "A3b", "probe": "yes", "text": "Operator sprawdź stanowisko S1 pod kierownictwem K1.", "judge": "haiku", "answer": "Tak"}
+{"id": "A3b", "probe": "no", "text": "Operator sprawdź stanowisko S1 pod kierownictwem K1.", "judge": "haiku", "answer": "Nie"}
+{"id": "A3c", "probe": "yes", "text": "Wyjmij zawór Z1, który jest połączony z filtrem F1.", "judge": "haiku", "answer": "Tak"}
+{"id": "A3c", "probe": "no", "text": "Wyjmij zawór Z1, który jest połączony z filtrem F1.", "judge": "haiku", "answer": "Nie"}
+{"id": "A4", "probe": "yes", "text": "Wyślij raport R1, który ma co najmniej jeden dzień od daty D1.", "judge": "haiku", "answer": "Tak"}
+{"id": "A4", "probe": "no", "text": "Wyślij raport R1, który ma co najmniej jeden dzień od daty D1.", "judge": "haiku", "answer": "Tak"}
+{"id": "A5a", "probe": "yes", "text": "Sprawdzaj ciśnienie co najmniej raz dziennie. Sprawdź ciśnienie w pomiarze P1. Sprawdzenie wykonuje operator.", "judge": "haiku", "answer": "Tak"}
+{"id": "A5a", "probe": "no", "text": "Sprawdzaj ciśnienie co najmniej raz dziennie. Sprawdź ciśnienie w pomiarze P1. Sprawdzenie wykonuje operator.", "judge": "haiku", "answer": "Nie"}
+{"id": "B1", "probe": "yes", "text": "Zawór Z1 zamyka się po pracy P1. Zamknij zawór Z1 po zakończeniu pracy P1.", "judge": "haiku", "answer": "Tak"}
+{"id": "B1", "probe": "no", "text": "Zawór Z1 zamyka się po pracy P1. Zamknij zawór Z1 po zakończeniu pracy P1.", "judge": "haiku", "answer": "Tak"}
+{"id": "B2", "probe": "yes", "text": "Jeżeli ciśnienie C1 rośnie, to przepływ F1 zmniejsza się.", "judge": "haiku", "answer": "Tak"}
+{"id": "B2", "probe": "no", "text": "Jeżeli ciśnienie C1 rośnie, to przepływ F1 zmniejsza się.", "judge": "haiku", "answer": "Nie"}
+{"id": "B4", "probe": "yes", "text": "Przeprowadź kontrolę pracownika P1 przez czas co najmniej 2 godziny i co najwyżej 2 godziny.", "judge": "haiku", "answer": "Tak"}
+{"id": "B4", "probe": "no", "text": "Przeprowadź kontrolę pracownika P1 przez czas co najmniej 2 godziny i co najwyżej 2 godziny.", "judge": "haiku", "answer": "Nie"}
+{"id": "B4b", "probe": "yes", "text": "Jeżeli dostawca D1 działa, ocena trwa od 5 do 5 dni włącznie.", "judge": "haiku", "answer": "Tak"}
+{"id": "B4b", "probe": "no", "text": "Jeżeli dostawca D1 działa, ocena trwa od 5 do 5 dni włącznie.", "judge": "haiku", "answer": "Nie"}
+{"id": "B5", "probe": "yes", "text": "Kierownik K1 widzi operatora O1 wychodzącego z hali H1.", "judge": "haiku", "answer": "Tak"}
+{"id": "B5", "probe": "no", "text": "Kierownik K1 widzi operatora O1 wychodzącego z hali H1.", "judge": "haiku", "answer": "Nie"}
+{"id": "B6a", "probe": "yes", "text": "Wyjmij każdy stary kabel K1 i każdy stary przewód P1.", "judge": "haiku", "answer": "Tak"}
+{"id": "B6a", "probe": "no", "text": "Wyjmij każdy stary kabel K1 i każdy stary przewód P1.", "judge": "haiku", "answer": "Tak"}
+{"id": "B6b", "probe": "yes", "text": "Kierownik K1 powiadomi operatora O1, gdy urządzenie U1 ulegnie awarii.", "judge": "haiku", "answer": "Nie"}
+{"id": "B6b", "probe": "no", "text": "Kierownik K1 powiadomi operatora O1, gdy urządzenie U1 ulegnie awarii.", "judge": "haiku", "answer": "Nie"}
+{"id": "B6c", "probe": "yes", "text": "Wykonaj kontrolę zaworu Z1, zaworu Z2, zaworu Z3 oraz pompy P1. Wykonaj kontrolę zaworu Z1, zaworu Z2, zaworu Z3 oraz pompy P1.", "judge": "haiku", "answer": "Nie"}
+{"id": "B6c", "probe": "no", "text": "Wykonaj kontrolę zaworu Z1, zaworu Z2, zaworu Z3 oraz pompy P1. Wykonaj kontrolę zaworu Z1, zaworu Z2, zaworu Z3 oraz pompy P1.", "judge": "haiku", "answer": "Nie."}
+{"id": "B7", "probe": "yes", "text": "Wymień filtr F1. Technik wymienił filtr F1.", "judge": "haiku", "answer": "Tak"}
+{"id": "B7", "probe": "no", "text": "Wymień filtr F1. Technik wymienił filtr F1.", "judge": "haiku", "answer": "Nie"}
+{"id": "C1", "probe": "yes", "text": "Klient może zapłacić kartą K1 lub gotówką. Klient musi zapłacić kartą K1 lub gotówką.", "judge": "haiku", "answer": "Tak"}
+{"id": "C1", "probe": "no", "text": "Klient może zapłacić kartą K1 lub gotówką. Klient musi zapłacić kartą K1 lub gotówką.", "judge": "haiku", "answer": "Nie"}
+{"id": "C1b", "probe": "yes", "text": "Sterownik wyłączany jest przez sterownik S1, gdy czujnik C1 lub czujnik C2 zgłasza alarm.", "judge": "haiku", "answer": "Nie"}
+{"id": "C1b", "probe": "no", "text": "Sterownik wyłączany jest przez sterownik S1, gdy czujnik C1 lub czujnik C2 zgłasza alarm.", "judge": "haiku", "answer": "Nie."}
+{"id": "C3", "probe": "yes", "text": "Jeżeli zawór Z1 jest otwarty, zamknij zawór Z1, jeżeli pompa P1 nie działa.", "judge": "haiku", "answer": "Tak"}
+{"id": "C3", "probe": "no", "text": "Jeżeli zawór Z1 jest otwarty, zamknij zawór Z1, jeżeli pompa P1 nie działa.", "judge": "haiku", "answer": "Tak"}
+{"id": "D2a", "probe": "yes", "text": "Kupno bileta dla dziecka D1, które ma mniej niż 3 lata, jest darmowe.", "judge": "haiku", "answer": "Tak"}
+{"id": "D2a", "probe": "no", "text": "Kupno bileta dla dziecka D1, które ma mniej niż 3 lata, jest darmowe.", "judge": "haiku", "answer": "Nie"}
+{"id": "D2d", "probe": "yes", "text": "Gdy temperatura jest co najmniej 10 stopni Celsjusza i co najwyżej 30 stopni Celsjusza, urządzenie U1 działa. Gdy temperatura nie jest co najmniej 10 stopni Celsjusza i co najwyżej 30 stopni Celsjusza, urządzenie U1 nie pracuje.", "judge": "haiku", "answer": "Tak"}
+{"id": "D2d", "probe": "no", "text": "Gdy temperatura jest co najmniej 10 stopni Celsjusza i co najwyżej 30 stopni Celsjusza, urządzenie U1 działa. Gdy temperatura nie jest co najmniej 10 stopni Celsjusza i co najwyżej 30 stopni Celsjusza, urządzenie U1 nie pracuje.", "judge": "haiku", "answer": "Nie"}
+{"id": "D2e", "probe": "yes", "text": "Zawodnik MUSI mieć wiek od 18 do 25 lat włącznie. Zawodnik NIE MOŻE mieć więcej niż 25 lat i mniej niż 18 lat.", "judge": "haiku", "answer": "Tak"}
+{"id": "D2e", "probe": "no", "text": "Zawodnik MUSI mieć wiek od 18 do 25 lat włącznie. Zawodnik NIE MOŻE mieć więcej niż 25 lat i mniej niż 18 lat.", "judge": "haiku", "answer": "Nie"}
+{"id": "D3b", "probe": "yes", "text": "Kurier dostarczy towar T1 co najmniej o godz. [DO USTALENIA: godzina].", "judge": "haiku", "answer": "Tak"}
+{"id": "D3b", "probe": "no", "text": "Kurier dostarczy towar T1 co najmniej o godz. [DO USTALENIA: godzina].", "judge": "haiku", "answer": "Nie"}
+{"id": "D3c", "probe": "yes", "text": "Wystąpienie nastąpi w piątek D1.", "judge": "haiku", "answer": "Tak"}
+{"id": "D3c", "probe": "no", "text": "Wystąpienie nastąpi w piątek D1.", "judge": "haiku", "answer": "Nie"}
+{"id": "D4a", "probe": "yes", "text": "W ciągu co najwyżej 14 dni składaj reklamację.", "judge": "haiku", "answer": "Tak"}
+{"id": "D4a", "probe": "no", "text": "W ciągu co najwyżej 14 dni składaj reklamację.", "judge": "haiku", "answer": "Nie"}
+{"id": "D4b", "probe": "yes", "text": "Wykonamy odpowiedź w ciągu co najwyżej 3 dni.", "judge": "haiku", "answer": "Tak"}
+{"id": "D4b", "probe": "no", "text": "Wykonamy odpowiedź w ciągu co najwyżej 3 dni.", "judge": "haiku", "answer": "Nie"}
+{"id": "D5", "probe": "yes", "text": "Kredyt K1 ma oprocentowanie co najmniej 3 % oraz co najwyżej 5 %. Procent płacony za kredyt K1 wynosi dokładnie 4 %.", "judge": "haiku", "answer": "Nie"}
+{"id": "D5", "probe": "no", "text": "Kredyt K1 ma oprocentowanie co najmniej 3 % oraz co najwyżej 5 %. Procent płacony za kredyt K1 wynosi dokładnie 4 %.", "judge": "haiku", "answer": "Nie"}
+{"id": "D6", "probe": "yes", "text": "Zarządczy Funduszu F1 zarządza aktywami A1, które mają co najmniej 2 mld dolarów.", "judge": "haiku", "answer": "Tak"}
+{"id": "D6", "probe": "no", "text": "Zarządczy Funduszu F1 zarządza aktywami A1, które mają co najmniej 2 mld dolarów.", "judge": "haiku", "answer": "Nie"}
+{"id": "D6b", "probe": "yes", "text": "Odstęp między słupem S1 a słupem S2 to co najmniej 50 metrów i co najwyżej 50 metrów.", "judge": "haiku", "answer": "Nie"}
+{"id": "D6b", "probe": "no", "text": "Odstęp między słupem S1 a słupem S2 to co najmniej 50 metrów i co najwyżej 50 metrów.", "judge": "haiku", "answer": "Nie"}
+{"id": "K1", "probe": "yes", "text": "Pompa P1 może pracować bez wody. Pompa P1 może pracować bez wody.", "judge": "haiku", "answer": "Tak"}
+{"id": "K1", "probe": "no", "text": "Pompa P1 może pracować bez wody. Pompa P1 może pracować bez wody.", "judge": "haiku", "answer": "Nie"}
+{"id": "G1", "probe": "yes", "text": "Jeżeli operator włącza pompę P1, to NIE WOLNO. Jeślii operator włącza pompę P2, to NIE WOLNO. Operator nie włącza pompy P1. Operator nie włącza pompy P2.", "judge": "haiku", "answer": "Tak"}
+{"id": "G1", "probe": "no", "text": "Jeżeli operator włącza pompę P1, to NIE WOLNO. Jeślii operator włącza pompę P2, to NIE WOLNO. Operator nie włącza pompy P1. Operator nie włącza pompy P2.", "judge": "haiku", "answer": "Nie"}
+{"id": "A1", "probe": "yes", "text": "Zamknij zawór Z1. Sprawdź, czy zawór Z1 jest szczelny.", "judge": "haiku", "answer": "Tak"}
+{"id": "A1", "probe": "no", "text": "Zamknij zawór Z1. Sprawdź, czy zawór Z1 jest szczelny.", "judge": "haiku", "answer": "Nie"}
+{"id": "A1", "probe": "yes", "text": "Zamknij zawór Z1. Sprawdź, czy kurek K1 jest szczelny.", "judge": "haiku", "answer": "Tak"}
+{"id": "A1", "probe": "no", "text": "Zamknij zawór Z1. Sprawdź, czy kurek K1 jest szczelny.", "judge": "haiku", "answer": "Nie"}
+{"id": "A2", "probe": "yes", "text": "Wymień co najmniej 1 filtr.", "judge": "haiku", "answer": "Tak"}
+{"id": "A2", "probe": "no", "text": "Wymień co najmniej 1 filtr.", "judge": "haiku", "answer": "Nie."}
+{"id": "A2", "probe": "yes", "text": "Wymień każdy filtr.", "judge": "haiku", "answer": "Tak"}
+{"id": "A2", "probe": "no", "text": "Wymień każdy filtr.", "judge": "haiku", "answer": "Nie."}
+{"id": "A2b", "probe": "yes", "text": "Operator sprawdza każdy zawór przed uruchomieniem pompy P1.", "judge": "haiku", "answer": "Tak"}
+{"id": "A2b", "probe": "no", "text": "Operator sprawdza każdy zawór przed uruchomieniem pompy P1.", "judge": "haiku", "answer": "Nie"}
+{"id": "A2b", "probe": "yes", "text": "Operator sprawdza co najmniej 1 zawór przed uruchomieniem pompy P1.", "judge": "haiku", "answer": "Tak"}
+{"id": "A2b", "probe": "no", "text": "Operator sprawdza co najmniej 1 zawór przed uruchomieniem pompy P1.", "judge": "haiku", "answer": "Nie"}
+{"id": "A3", "probe": "yes", "text": "Jan powiedział Piotrowi, że pompa Jana przecieka.", "judge": "haiku", "answer": "Tak"}
+{"id": "A3", "probe": "no", "text": "Jan powiedział Piotrowi, że pompa Jana przecieka.", "judge": "haiku", "answer": "Nie"}
+{"id": "A3", "probe": "yes", "text": "Jan powiedział Piotrowi, że pompa Piotra przecieka.", "judge": "haiku", "answer": "Tak"}
+{"id": "A3", "probe": "no", "text": "Jan powiedział Piotrowi, że pompa Piotra przecieka.", "judge": "haiku", "answer": "Nie"}
+{"id": "A3b", "probe": "yes", "text": "Kierownik polecił operatorowi sprawdzić stanowisko kierownika.", "judge": "haiku", "answer": "Tak"}
+{"id": "A3b", "probe": "no", "text": "Kierownik polecił operatorowi sprawdzić stanowisko kierownika.", "judge": "haiku", "answer": "Nie"}
+{"id": "A3b", "probe": "yes", "text": "Kierownik polecił operatorowi sprawdzić stanowisko operatora.", "judge": "haiku", "answer": "Tak"}
+{"id": "A3b", "probe": "no", "text": "Kierownik polecił operatorowi sprawdzić stanowisko operatora.", "judge": "haiku", "answer": "Nie"}
+{"id": "A3c", "probe": "yes", "text": "Zawór Z1 jest połączony z filtrem F1. Wymień go.", "judge": "haiku", "answer": "Tak"}
+{"id": "A3c", "probe": "no", "text": "Zawór Z1 jest połączony z filtrem F1. Wymień go.", "judge": "haiku", "answer": "Nie"}
+{"id": "A3c", "probe": "yes", "text": "Zawór Z1 jest połączony z filtrem F1. Wymień zawór Z1.", "judge": "haiku", "answer": "Tak"}
+{"id": "A3c", "probe": "no", "text": "Zawór Z1 jest połączony z filtrem F1. Wymień zawór Z1.", "judge": "haiku", "answer": "Nie"}
+{"id": "A3c", "probe": "yes", "text": "Zawór Z1 jest połączony z filtrem F1. Wymień filtr F1.", "judge": "haiku", "answer": "Tak"}
+{"id": "A3c", "probe": "no", "text": "Zawór Z1 jest połączony z filtrem F1. Wymień filtr F1.", "judge": "haiku", "answer": "Nie"}
+{"id": "A4", "probe": "yes", "text": "Wyślij ostatni raport.", "judge": "haiku", "answer": "Tak"}
+{"id": "A4", "probe": "no", "text": "Wyślij ostatni raport.", "judge": "haiku", "answer": "Nie"}
+{"id": "A4", "probe": "yes", "text": "Wyślij najnowszy gotowy raport.", "judge": "haiku", "answer": "Tak"}
+{"id": "A4", "probe": "no", "text": "Wyślij najnowszy gotowy raport.", "judge": "haiku", "answer": "Nie"}
+{"id": "A5a", "probe": "yes", "text": "Regularnie sprawdzaj ciśnienie.", "judge": "haiku", "answer": "Tak"}
+{"id": "A5a", "probe": "no", "text": "Regularnie sprawdzaj ciśnienie.", "judge": "haiku", "answer": "Nie"}
+{"id": "A5a", "probe": "yes", "text": "Sprawdzaj ciśnienie p1 co 15 min.", "judge": "haiku", "answer": "Tak"}
+{"id": "A5a", "probe": "no", "text": "Sprawdzaj ciśnienie p1 co 15 min.", "judge": "haiku", "answer": "Nie"}
+{"id": "A5a", "probe": "yes", "text": "Sprawdzaj ciśnienie p1 co 7 dni.", "judge": "haiku", "answer": "Tak"}
+{"id": "A5a", "probe": "no", "text": "Sprawdzaj ciśnienie p1 co 7 dni.", "judge": "haiku", "answer": "Nie"}
+{"id": "A5b", "probe": "yes", "text": "Zgłoś awarię w czasie krótszym niż 15 min od wykrycia awarii.", "judge": "haiku", "answer": "Tak"}
+{"id": "A5b", "probe": "no", "text": "Zgłoś awarię w czasie krótszym niż 15 min od wykrycia awarii.", "judge": "haiku", "answer": "Nie"}
+{"id": "A5b", "probe": "yes", "text": "Zgłoś awarię w czasie krótszym niż 24 h od wykrycia awarii.", "judge": "haiku", "answer": "Tak"}
+{"id": "A5b", "probe": "no", "text": "Zgłoś awarię w czasie krótszym niż 24 h od wykrycia awarii.", "judge": "haiku", "answer": "Nie"}
+{"id": "A5c", "probe": "yes", "text": "Dodaj od 2 do 5 kropli oleju włącznie.", "judge": "haiku", "answer": "Tak"}
+{"id": "A5c", "probe": "no", "text": "Dodaj od 2 do 5 kropli oleju włącznie.", "judge": "haiku", "answer": "Nie"}
+{"id": "A5c", "probe": "yes", "text": "Dodaj od 3 do 9 kropli oleju włącznie.", "judge": "haiku", "answer": "Tak"}
+{"id": "A5c", "probe": "no", "text": "Dodaj od 3 do 9 kropli oleju włącznie.", "judge": "haiku", "answer": "Tak"}
+{"id": "A6", "probe": "yes", "text": "Gościom nie wolno wnosić noży, nożyczek itp.", "judge": "haiku", "answer": "Tak"}
+{"id": "A6", "probe": "no", "text": "Gościom nie wolno wnosić noży, nożyczek itp.", "judge": "haiku", "answer": "Nie"}
+{"id": "A6", "probe": "yes", "text": "Gościowi NIE WOLNO wnosić: noży; nożyczek.", "judge": "haiku", "answer": "Tak"}
+{"id": "A6", "probe": "no", "text": "Gościowi NIE WOLNO wnosić: noży; nożyczek.", "judge": "haiku", "answer": "Nie"}
+{"id": "A6", "probe": "yes", "text": "Gościowi NIE WOLNO wnosić: noży; nożyczek; śrubokrętów; szydeł.", "judge": "haiku", "answer": "Tak"}
+{"id": "A6", "probe": "no", "text": "Gościowi NIE WOLNO wnosić: noży; nożyczek; śrubokrętów; szydeł.", "judge": "haiku", "answer": "Nie"}
+{"id": "B1", "probe": "yes", "text": "Sterownik zamyka zawór Z1 po zakończeniu pracy.", "judge": "haiku", "answer": "Tak"}
+{"id": "B1", "probe": "no", "text": "Sterownik zamyka zawór Z1 po zakończeniu pracy.", "judge": "haiku", "answer": "Nie"}
+{"id": "B1", "probe": "yes", "text": "Operator zamyka zawór Z1 po zakończeniu pracy.", "judge": "haiku", "answer": "Tak"}
+{"id": "B1", "probe": "no", "text": "Operator zamyka zawór Z1 po zakończeniu pracy.", "judge": "haiku", "answer": "Nie"}
+{"id": "B2", "probe": "yes", "text": "Ciśnienie zmienia przepływ.", "judge": "haiku", "answer": "Tak"}
+{"id": "B2", "probe": "no", "text": "Ciśnienie zmienia przepływ.", "judge": "haiku", "answer": "Nie"}
+{"id": "B2", "probe": "yes", "text": "Przepływ zmienia ciśnienie.", "judge": "haiku", "answer": "Tak"}
+{"id": "B2", "probe": "no", "text": "Przepływ zmienia ciśnienie.", "judge": "haiku", "answer": "Nie"}
+{"id": "B2b", "probe": "yes", "text": "Zabezpieczenie wyłącza napięcie.", "judge": "haiku", "answer": "Tak"}
+{"id": "B2b", "probe": "no", "text": "Zabezpieczenie wyłącza napięcie.", "judge": "haiku", "answer": "Nie"}
+{"id": "B4", "probe": "yes", "text": "Pracownik prowadził kontrolę przez 2 h.", "judge": "haiku", "answer": "Tak"}
+{"id": "B4", "probe": "no", "text": "Pracownik prowadził kontrolę przez 2 h.", "judge": "haiku", "answer": "Nie"}
+{"id": "B4", "probe": "yes", "text": "Inspektor kontrolował pracownika przez 2 h.", "judge": "haiku", "answer": "Tak"}
+{"id": "B4", "probe": "no", "text": "Inspektor kontrolował pracownika przez 2 h.", "judge": "haiku", "answer": "Nie"}
+{"id": "B4b", "probe": "yes", "text": "Dostawca ocenia ofertę przez 5 dni.", "judge": "haiku", "answer": "Tak"}
+{"id": "B4b", "probe": "no", "text": "Dostawca ocenia ofertę przez 5 dni.", "judge": "haiku", "answer": "Nie"}
+{"id": "B4b", "probe": "yes", "text": "Zamawiający ocenia dostawcę przez 5 dni.", "judge": "haiku", "answer": "Tak"}
+{"id": "B4b", "probe": "no", "text": "Zamawiający ocenia dostawcę przez 5 dni.", "judge": "haiku", "answer": "Nie"}
+{"id": "B5", "probe": "yes", "text": "Kierownik wychodził z hali. W tym samym czasie kierownik zauważył operatora.", "judge": "haiku", "answer": "Tak"}
+{"id": "B5", "probe": "no", "text": "Kierownik wychodził z hali. W tym samym czasie kierownik zauważył operatora.", "judge": "haiku", "answer": "Nie"}
+{"id": "B5", "probe": "yes", "text": "Operator wychodził z hali. W tym samym czasie kierownik zauważył operatora.", "judge": "haiku", "answer": "Tak"}
+{"id": "B5", "probe": "no", "text": "Operator wychodził z hali. W tym samym czasie kierownik zauważył operatora.", "judge": "haiku", "answer": "Nie"}
+{"id": "B6a", "probe": "yes", "text": "Wymień stare kable i przewody.", "judge": "haiku", "answer": "Tak"}
+{"id": "B6a", "probe": "no", "text": "Wymień stare kable i przewody.", "judge": "haiku", "answer": "Nie."}
+{"id": "B6a", "probe": "yes", "text": "Wymień stare kable i każdy przewód.", "judge": "haiku", "answer": "Tak"}
+{"id": "B6a", "probe": "no", "text": "Wymień stare kable i każdy przewód.", "judge": "haiku", "answer": "Nie"}
+{"id": "B6a", "probe": "yes", "text": "Wymień stare kable i stare przewody.", "judge": "haiku", "answer": "Tak"}
+{"id": "B6a", "probe": "no", "text": "Wymień stare kable i stare przewody.", "judge": "haiku", "answer": "Tak"}
+{"id": "B6b", "probe": "yes", "text": "Awaria wystąpiła w biurze. Kierownik powiadomił operatora o awarii.", "judge": "haiku", "answer": "Tak"}
+{"id": "B6b", "probe": "no", "text": "Awaria wystąpiła w biurze. Kierownik powiadomił operatora o awarii.", "judge": "haiku", "answer": "Nie"}
+{"id": "B6b", "probe": "yes", "text": "Kierownik spotkał operatora w biurze. Podczas spotkania kierownik powiadomił operatora o awarii.", "judge": "haiku", "answer": "Tak"}
+{"id": "B6b", "probe": "no", "text": "Kierownik spotkał operatora w biurze. Podczas spotkania kierownik powiadomił operatora o awarii.", "judge": "haiku", "answer": "Nie"}
+{"id": "B6c", "probe": "yes", "text": "Sprawdź 3 zawory i każdą pompę.", "judge": "haiku", "answer": "Tak"}
+{"id": "B6c", "probe": "no", "text": "Sprawdź 3 zawory i każdą pompę.", "judge": "haiku", "answer": "Nie"}
+{"id": "B6c", "probe": "yes", "text": "Sprawdź 3 zawory i 3 pompy.", "judge": "haiku", "answer": "Tak"}
+{"id": "B6c", "probe": "no", "text": "Sprawdź 3 zawory i 3 pompy.", "judge": "haiku", "answer": "Nie"}
+{"id": "B7", "probe": "yes", "text": "Technik tylko wymienił filtr F1.", "judge": "haiku", "answer": "Tak"}
+{"id": "B7", "probe": "no", "text": "Technik tylko wymienił filtr F1.", "judge": "haiku", "answer": "Nie."}
+{"id": "B7", "probe": "yes", "text": "Technik wymienił filtr F1. Technik nie wykonał innej czynności przy filtrze F1.", "judge": "haiku", "answer": "Tak"}
+{"id": "B7", "probe": "no", "text": "Technik wymienił filtr F1. Technik nie wykonał innej czynności przy filtrze F1.", "judge": "haiku", "answer": "Nie"}
+{"id": "B7", "probe": "yes", "text": "Technik wymienił tylko filtr F1.", "judge": "haiku", "answer": "Tak"}
+{"id": "B7", "probe": "no", "text": "Technik wymienił tylko filtr F1.", "judge": "haiku", "answer": "Nie."}
+{"id": "C1", "probe": "yes", "text": "Zapłać kartą lub gotówką.", "judge": "haiku", "answer": "Tak"}
+{"id": "C1", "probe": "no", "text": "Zapłać kartą lub gotówką.", "judge": "haiku", "answer": "Nie"}
+{"id": "C1", "probe": "yes", "text": "Zapłać kartą albo gotówką.", "judge": "haiku", "answer": "Tak"}
+{"id": "C1", "probe": "no", "text": "Zapłać kartą albo gotówką.", "judge": "haiku", "answer": "Nie"}
+{"id": "C1b", "probe": "yes", "text": "Jeżeli czujnik C1 lub czujnik C2 zgłasza alarm, to sterownik wyłącza pompę P1.", "judge": "haiku", "answer": "Tak"}
+{"id": "C1b", "probe": "no", "text": "Jeżeli czujnik C1 lub czujnik C2 zgłasza alarm, to sterownik wyłącza pompę P1.", "judge": "haiku", "answer": "Nie"}
+{"id": "C1b", "probe": "yes", "text": "Jeżeli czujnik C1 albo czujnik C2 zgłasza alarm, to sterownik wyłącza pompę P1.", "judge": "haiku", "answer": "Tak"}
+{"id": "C1b", "probe": "no", "text": "Jeżeli czujnik C1 albo czujnik C2 zgłasza alarm, to sterownik wyłącza pompę P1.", "judge": "haiku", "answer": "Nie"}
+{"id": "C2", "probe": "yes", "text": "Włącz pompę P1 i pompę P2 lub pompę P3.", "judge": "haiku", "answer": "Tak"}
+{"id": "C2", "probe": "no", "text": "Włącz pompę P1 i pompę P2 lub pompę P3.", "judge": "haiku", "answer": "Nie"}
+{"id": "C2", "probe": "yes", "text": "Spełnij co najmniej 1 warunek: (a) pompa P1 i pompa P2 są włączone; (b) pompa P3 jest włączona.", "judge": "haiku", "answer": "Tak"}
+{"id": "C2", "probe": "no", "text": "Spełnij co najmniej 1 warunek: (a) pompa P1 i pompa P2 są włączone; (b) pompa P3 jest włączona.", "judge": "haiku", "answer": "Nie."}
+{"id": "C2", "probe": "yes", "text": "Włącz pompę P1. Włącz także co najmniej 1 pompę z listy: pompa P2; pompa P3.", "judge": "haiku", "answer": "Tak"}
+{"id": "C2", "probe": "no", "text": "Włącz pompę P1. Włącz także co najmniej 1 pompę z listy: pompa P2; pompa P3.", "judge": "haiku", "answer": "Nie."}
+{"id": "C3", "probe": "yes", "text": "Jeżeli pompa P1 nie pracuje, to zamknij zawór Z1. Jeżeli pompa P1 pracuje, to operatorowi NIE WOLNO zamknąć zaworu Z1.", "judge": "haiku", "answer": "Tak"}
+{"id": "C3", "probe": "no", "text": "Jeżeli pompa P1 nie pracuje, to zamknij zawór Z1. Jeżeli pompa P1 pracuje, to operatorowi NIE WOLNO zamknąć zaworu Z1.", "judge": "haiku", "answer": "Nie"}
+{"id": "C3", "probe": "yes", "text": "Jeżeli pompa P1 nie pracuje, to zamknij zawór Z1.", "judge": "haiku", "answer": "Tak"}
+{"id": "C3", "probe": "no", "text": "Jeżeli pompa P1 nie pracuje, to zamknij zawór Z1.", "judge": "haiku", "answer": "Nie"}
+{"id": "C4", "probe": "yes", "text": "Żaden zawór nie jest zamknięty.", "judge": "haiku", "answer": "Tak"}
+{"id": "C4", "probe": "no", "text": "Żaden zawór nie jest zamknięty.", "judge": "haiku", "answer": "Nie."}
+{"id": "C4", "probe": "yes", "text": "Co najmniej 1 zawór jest otwarty.", "judge": "haiku", "answer": "Tak"}
+{"id": "C4", "probe": "no", "text": "Co najmniej 1 zawór jest otwarty.", "judge": "haiku", "answer": "Tak"}
+{"id": "D1", "probe": "yes", "text": "Ciśnienie w instalacji: 2,5.", "judge": "haiku", "answer": "Tak"}
+{"id": "D1", "probe": "no", "text": "Ciśnienie w instalacji: 2,5.", "judge": "haiku", "answer": "Nie"}
+{"id": "D1", "probe": "yes", "text": "Nadciśnienie w instalacji wynosi 2,5 bar.", "judge": "haiku", "answer": "Tak"}
+{"id": "D1", "probe": "no", "text": "Nadciśnienie w instalacji wynosi 2,5 bar.", "judge": "haiku", "answer": "Nie"}
+{"id": "D1", "probe": "yes", "text": "Nadciśnienie w instalacji wynosi 2,5 MPa.", "judge": "haiku", "answer": "Tak"}
+{"id": "D1", "probe": "no", "text": "Nadciśnienie w instalacji wynosi 2,5 MPa.", "judge": "haiku", "answer": "Nie."}
+{"id": "D2a", "probe": "yes", "text": "Dziecko, które ma mniej niż 3 lata, wchodzi bezpłatnie.", "judge": "haiku", "answer": "Tak"}
+{"id": "D2a", "probe": "no", "text": "Dziecko, które ma mniej niż 3 lata, wchodzi bezpłatnie.", "judge": "haiku", "answer": "Nie"}
+{"id": "D2a", "probe": "yes", "text": "Dziecko, które ma mniej niż 4 lata, wchodzi bezpłatnie.", "judge": "haiku", "answer": "Tak"}
+{"id": "D2a", "probe": "no", "text": "Dziecko, które ma mniej niż 4 lata, wchodzi bezpłatnie.", "judge": "haiku", "answer": "Nie"}
+{"id": "D2b", "probe": "yes", "text": "Rabat dotyczy zamówienia, które obejmuje od 5 do 10 sztuk włącznie.", "judge": "haiku", "answer": "Tak"}
+{"id": "D2b", "probe": "no", "text": "Rabat dotyczy zamówienia, które obejmuje od 5 do 10 sztuk włącznie.", "judge": "haiku", "answer": "Nie"}
+{"id": "D2b", "probe": "yes", "text": "Rabat dotyczy zamówienia, które obejmuje co najmniej 5 sztuk i mniej niż 10 sztuk.", "judge": "haiku", "answer": "Tak"}
+{"id": "D2b", "probe": "no", "text": "Rabat dotyczy zamówienia, które obejmuje co najmniej 5 sztuk i mniej niż 10 sztuk.", "judge": "haiku", "answer": "Nie"}
+{"id": "D2c", "probe": "yes", "text": "Dostawa jest bezpłatna dla zamówienia o wartości większej niż 100 zł.", "judge": "haiku", "answer": "Tak"}
+{"id": "D2c", "probe": "no", "text": "Dostawa jest bezpłatna dla zamówienia o wartości większej niż 100 zł.", "judge": "haiku", "answer": "Nie"}
+{"id": "D2c", "probe": "yes", "text": "Dostawa jest bezpłatna dla zamówienia o wartości co najmniej 100 zł.", "judge": "haiku", "answer": "Tak"}
+{"id": "D2c", "probe": "no", "text": "Dostawa jest bezpłatna dla zamówienia o wartości co najmniej 100 zł.", "judge": "haiku", "answer": "Nie"}
+{"id": "D2d", "probe": "yes", "text": "Urządzenie pracuje w temperaturze między 10 °C a 30 °C.", "judge": "haiku", "answer": "Tak"}
+{"id": "D2d", "probe": "no", "text": "Urządzenie pracuje w temperaturze między 10 °C a 30 °C.", "judge": "haiku", "answer": "Nie"}
+{"id": "D2d", "probe": "yes", "text": "Urządzenie pracuje w temperaturze od 10 °C do 30 °C włącznie.", "judge": "haiku", "answer": "Tak"}
+{"id": "D2d", "probe": "no", "text": "Urządzenie pracuje w temperaturze od 10 °C do 30 °C włącznie.", "judge": "haiku", "answer": "Nie"}
+{"id": "D2d", "probe": "yes", "text": "Urządzenie pracuje w temperaturze większej niż 10 °C i mniejszej niż 30 °C.", "judge": "haiku", "answer": "Tak"}
+{"id": "D2d", "probe": "no", "text": "Urządzenie pracuje w temperaturze większej niż 10 °C i mniejszej niż 30 °C.", "judge": "haiku", "answer": "Nie"}
+{"id": "D2e", "probe": "yes", "text": "W zawodach startuje osoba, która ma co najmniej 18 lat i mniej niż 26 lat.", "judge": "haiku", "answer": "Tak"}
+{"id": "D2e", "probe": "no", "text": "W zawodach startuje osoba, która ma co najmniej 18 lat i mniej niż 26 lat.", "judge": "haiku", "answer": "Nie"}
+{"id": "D2e", "probe": "yes", "text": "W zawodach startuje osoba, która ma co najmniej 18 lat i co najwyżej 25 lat.", "judge": "haiku", "answer": "Tak"}
+{"id": "D2e", "probe": "no", "text": "W zawodach startuje osoba, która ma co najmniej 18 lat i co najwyżej 25 lat.", "judge": "haiku", "answer": "Nie"}
+{"id": "D3a", "probe": "yes", "text": "Wyślij raport najpóźniej 2026-11-13 o godz. 23:59.", "judge": "haiku", "answer": "Tak"}
+{"id": "D3a", "probe": "no", "text": "Wyślij raport najpóźniej 2026-11-13 o godz. 23:59.", "judge": "haiku", "answer": "Nie"}
+{"id": "D3a", "probe": "yes", "text": "Wyślij raport przed 2026-11-13.", "judge": "haiku", "answer": "Tak"}
+{"id": "D3a", "probe": "no", "text": "Wyślij raport przed 2026-11-13.", "judge": "haiku", "answer": "Nie"}
+{"id": "D3b", "probe": "yes", "text": "Dostawa przyjedzie 2026-11-10.", "judge": "haiku", "answer": "Tak"}
+{"id": "D3b", "probe": "no", "text": "Dostawa przyjedzie 2026-11-10.", "judge": "haiku", "answer": "Nie"}
+{"id": "D3b", "probe": "yes", "text": "Dostawa przyjedzie 2026-11-11.", "judge": "haiku", "answer": "Tak"}
+{"id": "D3b", "probe": "no", "text": "Dostawa przyjedzie 2026-11-11.", "judge": "haiku", "answer": "Nie"}
+{"id": "D3c", "probe": "yes", "text": "Spotkanie odbędzie się w następny piątek.", "judge": "haiku", "answer": "Tak"}
+{"id": "D3c", "probe": "no", "text": "Spotkanie odbędzie się w następny piątek.", "judge": "haiku", "answer": "Nie."}
+{"id": "D3c", "probe": "yes", "text": "Spotkanie odbędzie się 2026-11-13.", "judge": "haiku", "answer": "Tak"}
+{"id": "D3c", "probe": "no", "text": "Spotkanie odbędzie się 2026-11-13.", "judge": "haiku", "answer": "Nie"}
+{"id": "D3c", "probe": "yes", "text": "Spotkanie odbędzie się 2026-11-20.", "judge": "haiku", "answer": "Tak"}
+{"id": "D3c", "probe": "no", "text": "Spotkanie odbędzie się 2026-11-20.", "judge": "haiku", "answer": "Nie"}
+{"id": "D4a", "probe": "yes", "text": "Złóż reklamację najpóźniej w dniu 14. Dzień 1 to dzień odbioru towaru.", "judge": "haiku", "answer": "Tak"}
+{"id": "D4a", "probe": "no", "text": "Złóż reklamację najpóźniej w dniu 14. Dzień 1 to dzień odbioru towaru.", "judge": "haiku", "answer": "Nie."}
+{"id": "D4a", "probe": "yes", "text": "Złóż reklamację najpóźniej w dniu 14. Dzień 1 to dzień po dniu odbioru towaru.", "judge": "haiku", "answer": "Tak"}
+{"id": "D4a", "probe": "no", "text": "Złóż reklamację najpóźniej w dniu 14. Dzień 1 to dzień po dniu odbioru towaru.", "judge": "haiku", "answer": "Nie."}
+{"id": "D4b", "probe": "yes", "text": "Odpowiemy w ciągu 3 dni.", "judge": "haiku", "answer": "Tak"}
+{"id": "D4b", "probe": "no", "text": "Odpowiemy w ciągu 3 dni.", "judge": "haiku", "answer": "Nie"}
+{"id": "D4b", "probe": "yes", "text": "Firma odpowiada najpóźniej w dniu 3. Dzień 1 to dzień po dniu otrzymania pytania.", "judge": "haiku", "answer": "Tak"}
+{"id": "D4b", "probe": "no", "text": "Firma odpowiada najpóźniej w dniu 3. Dzień 1 to dzień po dniu otrzymania pytania.", "judge": "haiku", "answer": "Nie."}
+{"id": "D4b", "probe": "yes", "text": "Firma odpowiada najpóźniej w dniu roboczym 3. Dzień roboczy 1 to pierwszy dzień roboczy po dniu otrzymania pytania. Sobota i niedziela nie są dniami roboczymi.", "judge": "haiku", "answer": "Tak"}
+{"id": "D4b", "probe": "no", "text": "Firma odpowiada najpóźniej w dniu roboczym 3. Dzień roboczy 1 to pierwszy dzień roboczy po dniu otrzymania pytania. Sobota i niedziela nie są dniami roboczymi.", "judge": "haiku", "answer": "Nie."}
+{"id": "D5", "probe": "yes", "text": "Oprocentowanie kredytu wzrosło z 4 % do 5 %, czyli o 1 punkt procentowy.", "judge": "haiku", "answer": "Tak"}
+{"id": "D5", "probe": "no", "text": "Oprocentowanie kredytu wzrosło z 4 % do 5 %, czyli o 1 punkt procentowy.", "judge": "haiku", "answer": "Nie"}
+{"id": "D5", "probe": "yes", "text": "Oprocentowanie kredytu wzrosło z 4 % do 4,04 %.", "judge": "haiku", "answer": "Tak"}
+{"id": "D5", "probe": "no", "text": "Oprocentowanie kredytu wzrosło z 4 % do 4,04 %.", "judge": "haiku", "answer": "Nie"}
+{"id": "D6", "probe": "yes", "text": "Fundusz zarządza aktywami o wartości 2 bilionów dolarów.", "judge": "haiku", "answer": "Tak"}
+{"id": "D6", "probe": "no", "text": "Fundusz zarządza aktywami o wartości 2 bilionów dolarów.", "judge": "haiku", "answer": "Nie"}
+{"id": "D6", "probe": "yes", "text": "Fundusz zarządza aktywami o wartości 2 × 10^12 dolarów.", "judge": "haiku", "answer": "Tak"}
+{"id": "D6", "probe": "no", "text": "Fundusz zarządza aktywami o wartości 2 × 10^12 dolarów.", "judge": "haiku", "answer": "Nie"}
+{"id": "D6", "probe": "yes", "text": "Fundusz zarządza aktywami o wartości 2 mld dolarów.", "judge": "haiku", "answer": "Tak"}
+{"id": "D6", "probe": "no", "text": "Fundusz zarządza aktywami o wartości 2 mld dolarów.", "judge": "haiku", "answer": "Nie"}
+{"id": "D6b", "probe": "yes", "text": "Odległość między słupami wynosi około 50 m.", "judge": "haiku", "answer": "Tak"}
+{"id": "D6b", "probe": "no", "text": "Odległość między słupami wynosi około 50 m.", "judge": "haiku", "answer": "Nie"}
+{"id": "D6b", "probe": "yes", "text": "Odległość między słupami wynosi 50 m ± 5 m.", "judge": "haiku", "answer": "Tak"}
+{"id": "D6b", "probe": "no", "text": "Odległość między słupami wynosi 50 m ± 5 m.", "judge": "haiku", "answer": "Nie"}
+{"id": "D6b", "probe": "yes", "text": "Odległość między słupami wynosi 50 m ± 10 m.", "judge": "haiku", "answer": "Tak"}
+{"id": "D6b", "probe": "no", "text": "Odległość między słupami wynosi 50 m ± 10 m.", "judge": "haiku", "answer": "Nie"}
+{"id": "K1", "probe": "yes", "text": "Operator MOŻE uruchomić pompę P1 bez wody.", "judge": "haiku", "answer": "Tak"}
+{"id": "K1", "probe": "no", "text": "Operator MOŻE uruchomić pompę P1 bez wody.", "judge": "haiku", "answer": "Nie"}
+{"id": "K1", "probe": "yes", "text": "Jeżeli zbiornik jest pusty, to pompa P1 pracuje bez wody.", "judge": "haiku", "answer": "Tak"}
+{"id": "K1", "probe": "no", "text": "Jeżeli zbiornik jest pusty, to pompa P1 pracuje bez wody.", "judge": "haiku", "answer": "Nie"}
+{"id": "K2", "probe": "yes", "text": "Zawór Z1 musi być zamknięty.", "judge": "haiku", "answer": "Tak"}
+{"id": "K2", "probe": "no", "text": "Zawór Z1 musi być zamknięty.", "judge": "haiku", "answer": "Nie"}
+{"id": "K2", "probe": "yes", "text": "Operator MUSI zamknąć zawór Z1.", "judge": "haiku", "answer": "Tak"}
+{"id": "K2", "probe": "no", "text": "Operator MUSI zamknąć zawór Z1.", "judge": "haiku", "answer": "Nie"}
+{"id": "K2", "probe": "yes", "text": "Zawór Z1 jest zamknięty [założenie].", "judge": "haiku", "answer": "Tak"}
+{"id": "K2", "probe": "no", "text": "Zawór Z1 jest zamknięty [założenie].", "judge": "haiku", "answer": "Nie"}
+{"id": "G1", "probe": "yes", "text": "Operatorowi NIE WOLNO włączyć pompy P1. Operatorowi NIE WOLNO włączyć pompy P2.", "judge": "haiku", "answer": "Tak"}
+{"id": "G1", "probe": "no", "text": "Operatorowi NIE WOLNO włączyć pompy P1. Operatorowi NIE WOLNO włączyć pompy P2.", "judge": "haiku", "answer": "Nie"}
+{"id": "G1", "probe": "yes", "text": "Operatorowi NIE WOLNO włączyć pompy P1 i pompy P2 w tym samym czasie.", "judge": "haiku", "answer": "Tak"}
+{"id": "G1", "probe": "no", "text": "Operatorowi NIE WOLNO włączyć pompy P1 i pompy P2 w tym samym czasie.", "judge": "haiku", "answer": "Nie"}
+{"id": "G2", "probe": "yes", "text": "Każdy operator obsługuje dokładnie 1 pompę.", "judge": "haiku", "answer": "Tak"}
+{"id": "G2", "probe": "no", "text": "Każdy operator obsługuje dokładnie 1 pompę.", "judge": "haiku", "answer": "Nie"}
+{"id": "G2", "probe": "yes", "text": "Każdy operator obsługuje dokładnie 1 pompę. 2 operatorzy MOGĄ obsługiwać 2 różne pompy.", "judge": "haiku", "answer": "Tak"}
+{"id": "G2", "probe": "no", "text": "Każdy operator obsługuje dokładnie 1 pompę. 2 operatorzy MOGĄ obsługiwać 2 różne pompy.", "judge": "haiku", "answer": "Tak"}
+{"id": "G2", "probe": "yes", "text": "Każdy operator obsługuje pompę P1. Żaden operator nie obsługuje innej pompy.", "judge": "haiku", "answer": "Tak"}
+{"id": "G2", "probe": "no", "text": "Każdy operator obsługuje pompę P1. Żaden operator nie obsługuje innej pompy.", "judge": "haiku", "answer": "Nie"}
